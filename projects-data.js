@@ -107,7 +107,14 @@ window.PROJECTS = [
         { tr: "Randevu için Calendly API; yayın ve sürekli dağıtım (CI/CD) Vercel ile.", en: "The Calendly API for appointments; deployment and continuous delivery (CI/CD) with Vercel." }
       ]}
     ],
-    images: []
+    images: [
+      { src: "assets/shots/psk-anasayfa.webp", alt: { tr: "Klinik psikolog sitesinin ana sayfası", en: "Home page of the clinical psychologist's website" }, cap: { tr: "Ana sayfa: karşılama bölümü, Türkçe/İngilizce dil seçimi ve randevu çağrısı", en: "Home: hero section, Turkish/English switch and booking call to action" } },
+      { src: "assets/shots/psk-hizmetler.png", alt: { tr: "Hizmetler ve uzmanlık alanları bölümü", en: "Services and areas of expertise section" }, cap: { tr: "Hizmetler ve uzmanlık alanları", en: "Services and areas of expertise" } },
+      { src: "assets/shots/psk-iletisim.png", alt: { tr: "İletişim bilgileri ve Calendly randevu takvimi", en: "Contact details and Calendly booking calendar" }, cap: { tr: "İletişim ve randevu: onay kutuları ve Calendly takvimi", en: "Contact and booking: consent checkboxes and Calendly calendar" } },
+      { src: "assets/shots/psk-formlar.png", alt: { tr: "Bilgilendirme formları sayfası", en: "Information forms page" }, cap: { tr: "Bilgilendirme formları: aranabilir, indirilebilir liste", en: "Information forms: a searchable, downloadable list" } },
+      { src: "assets/shots/psk-olcek.png", alt: { tr: "Beck Depresyon Envanteri çevrimiçi ölçek sayfası", en: "Online Beck Depression Inventory page" }, cap: { tr: "Çevrimiçi ölçek: soru soru ilerleme çubuğuyla doldurma", en: "Online scale: answered question by question with a progress bar" } },
+      { src: "assets/shots/psk-panel.png", alt: { tr: "Yönetim paneli, danışan isimleri gizlenmiş", en: "Admin panel with client names hidden" }, cap: { tr: "Yönetim paneli: özet kartları ve son doldurulan ölçekler (danışan isimleri gizlendi)", en: "Admin panel: summary cards and latest completed scales (client names hidden)" } }
+    ]
   },
   {
     id: "euts", letter: "E", color: "green",
