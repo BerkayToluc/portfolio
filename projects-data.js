@@ -104,6 +104,41 @@ window.PROJECTS = [
     images: []
   },
   {
+    id: "euts", letter: "E", color: "green",
+    name: "EÜTS Yönetim Paneli",
+    logo: "",
+    live: "",
+    repo: "https://github.com/BerkayToluc/EUTS-Yonetim-Paneli",
+    dates: { tr: "Haziran – Temmuz 2026", en: "June – July 2026" },
+    role: { tr: "Staj projesi: veritabanından arayüze full-stack geliştirme", en: "Internship project: full-stack development from database to interface" },
+    tagline: {
+      tr: "Toplu taşıma araçlarının günlük biniş, hasılat ve hat performansını izleyen, raporlayan yönetim paneli.",
+      en: "An admin panel that tracks and reports daily boardings, revenue and line performance for public transport vehicles."
+    },
+    chips: ["ASP.NET Core", "React", "SQL Server", "Dapper", "Tailwind", "Recharts", "JWT"],
+    summary: {
+      tr: "EÜTS (Elektronik Ücret Toplama Sistemi) Yönetim Paneli, Asis Elektronik ve Bilişim Sistemleri'ndeki Veritabanı Sistemleri biriminde stajım sırasında geliştirdiğim full-stack bir uygulama. Toplu taşıma araçlarının günlük biniş, hasılat ve hat performansını tek ekrandan izlemeyi, yönetmeyi ve rapor olarak dışa aktarmayı sağlıyor.",
+      en: "The EÜTS (Electronic Fare Collection System) Admin Panel is a full-stack application I built during my internship in the Database Systems unit at Asis Elektronik ve Bilişim Sistemleri. It lets you monitor and manage daily boardings, revenue and line performance for public transport vehicles from one screen, and export them as reports."
+    },
+    sections: [
+      { h: { tr: "Neler yaptım", en: "What I built" }, items: [
+        { tr: "Dashboard: günlük toplam biniş ve gelir kartları ile saatlik yoğunluğu gösteren grafik.", en: "Dashboard: cards for total daily boardings and revenue, and a chart of hourly passenger load." },
+        { tr: "Hat yönetimi: hatları listeleme, ekleme, düzenleme ve silme. Her hattın günlük biniş ve gelirini gösteren liste ile hat detay sayfası.", en: "Line management: list, add, edit and delete lines, with a list showing each line's daily boardings and revenue, and a detail page per line." },
+        { tr: "Araç yönetimi: araçları plakaya ve bağlı oldukları hatta göre listeleme, yeni araç ekleme ve silme; araç başına günlük yolcu ve hasılat.", en: "Vehicle management: list vehicles by plate and assigned line, add and delete vehicles, with daily passengers and revenue per vehicle." },
+        { tr: "Kart sorgulama: kart numarası ile kartın son 20 kullanımı (zaman, ücret, kart tipi, hat, plaka).", en: "Card lookup: enter a card number to see its last 20 uses (time, fare, card type, line, plate)." },
+        { tr: "Kurumsal raporlama: günlük hat performans raporunu tek tıkla Excel ve PDF olarak indirme.", en: "Corporate reporting: download the daily line performance report as Excel or PDF in one click." },
+        { tr: "Yönetici girişi: JWT tabanlı oturum; giriş yapılmadan panel sayfalarına erişilemez.", en: "Admin login: a JWT-based session; the panel pages are not reachable without signing in." }
+      ]},
+      { h: { tr: "Teknik yapı", en: "How it works" }, items: [
+        { tr: "Backend, C# ASP.NET Core Web API ve Dapper ile; Dashboard ve performans raporu SQL Server'daki saklı yordamlardan (stored procedure) beslenir, diğer uçlar parametreli sorgular kullanır.", en: "The backend is a C# ASP.NET Core Web API with Dapper. The dashboard and performance report are fed by SQL Server stored procedures; the other endpoints use parameterized queries." },
+        { tr: "REST uçları: dashboard, hatlar (listeleme, detay, performans raporu, ekleme, güncelleme, silme), araçlar ve kart geçmişi.", en: "REST endpoints: dashboard, lines (list, detail, performance report, create, update, delete), vehicles and card history." },
+        { tr: "Veritabanı Microsoft SQL Server: biniş, hat, araç ve kart tipi tabloları ilişkili. Test ortamı için araçları hatlara bağlayıp örnek biniş verisi üreten bir SQL simülasyon betiği ve veritabanı yedeği depoda.", en: "The database is Microsoft SQL Server with related tables for boardings, lines, vehicles and card types. The repository includes a SQL simulation script that assigns vehicles to lines and generates sample boardings for testing, plus a database backup." },
+        { tr: "Ön yüz React 19, Vite ve Tailwind 4; grafikler Recharts, dışa aktarma SheetJS (Excel) ve jsPDF ile; sayfa yönlendirme ve korumalı rotalar React Router ile.", en: "The front end uses React 19, Vite and Tailwind 4; charts use Recharts, exports use SheetJS (Excel) and jsPDF, and routing with protected routes uses React Router." }
+      ]}
+    ],
+    images: []
+  },
+  {
     id: "transit", letter: "S", color: "red",
     name: "SmartTransit",
     logo: "assets/logos/transit.svg",
