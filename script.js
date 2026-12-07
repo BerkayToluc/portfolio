@@ -7,7 +7,7 @@ const EN = {
   r1:"Okan University", r1s:"Information Systems and Technologies",
   r4:"Projects and internship", r4s:"Internship at Asis Elektronik ve Bilişim Sistemleri<br>4 projects since February 2026",
   r5:"Graduation", r5s:"Next stop: your team",
-  h_projects:"Projects", projects_intro:"All four are end to end: design, database, API, interface and deployment.",
+  h_projects:"Projects", projects_intro:"All four are end to end: design, database, API, interface and deployment. Hover for a summary, click for details.",
   l_live:"Open live site", l_demo:"Open demo", w1:"February – April 2026", w2:"October – November 2026", w3:"April – May 2026", w4:"Since September 2026", l_code:"Source code",
   p1_what:"A finance platform that tracks currencies, gold and crypto in real time and values a portfolio at current rates.",
   p1_a:"Users can calculate their portfolio value live against current rates. Data comes from Binance, Truncgil and CNBC, and a cache shared across server workers prevents data conflicts.",
@@ -46,6 +46,7 @@ function setLang(l){
   document.querySelectorAll("[data-i18n-alt]").forEach(el => { const k = el.dataset.i18nAlt; el.alt = l==="en" ? EN[k] : TR["alt:"+k]; });
   document.querySelectorAll("[data-i18n-aria]").forEach(el => { const k = el.dataset.i18nAria; el.setAttribute("aria-label", l==="en" ? EN[k] : TR["aria:"+k]); });
   btn.textContent = l === "en" ? "TR" : "EN";
+  document.dispatchEvent(new CustomEvent("langchange", { detail: l }));
   try { localStorage.setItem("lang", l); } catch(e){}
 }
 btn.addEventListener("click", () => setLang(document.documentElement.lang === "en" ? "tr" : "en"));
@@ -65,12 +66,14 @@ document.getElementById("theme").addEventListener("click", () => {
   if (!matchMedia("(hover:hover) and (pointer:fine)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   const root = document.documentElement, glow = document.querySelector(".glow"),
         hero = document.querySelector(".hero"), route = document.querySelector(".route"), scene = document.querySelector(".scene");
+  const heroParts = hero && route && scene;
   let raf = 0, ev = null;
   const apply = () => {
     raf = 0;
     glow.style.setProperty("--gx", ev.clientX + "px");
     glow.style.setProperty("--gy", ev.clientY + "px");
     glow.style.setProperty("--go", 1);
+    if (!heroParts) return;
     const hr = hero.getBoundingClientRect();
     const inHero = ev.clientY > hr.top - 60 && ev.clientY < hr.bottom + 60;
     route.style.setProperty("--ho", inHero ? 1 : 0);
