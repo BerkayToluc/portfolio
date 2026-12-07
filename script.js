@@ -53,46 +53,6 @@ let saved = null; try { saved = localStorage.getItem("lang"); } catch(e){}
 if (saved === "en") setLang("en");
 document.getElementById("yil").textContent = new Date().getFullYear();
 
-// ambient background code: typed once when it scrolls into view
-(() => {
-  const SNIP = {
-    cs:`[HttpGet("{id}")]
-public async Task<IActionResult> Get(int id)
-{
-    var trip = await _db.QueryFirstAsync<Trip>(
-        "SELECT * FROM Trips WHERE Id = @id",
-        new { id });
-    return Ok(trip);
-}`,
-    py:`@app.get("/rates")
-async def rates():
-    data = await fetch_all(
-        ["binance", "truncgil", "cnbc"])
-    cache.write(data)
-    return {"ok": True, "n": len(data)}`,
-    sql:`SELECT p.user_id,
-       SUM(a.amount * r.rate) AS total
-FROM portfolio p
-JOIN assets a ON a.portfolio_id = p.id
-JOIN rates  r ON r.symbol = a.symbol
-GROUP BY p.user_id;`,
-    ts:`export async function plan(from: Stop, to: Stop) {
-  const graph = await loadGraph();
-  const routes = raptor(graph, from, to);
-  return routes.sort(byDuration).slice(0, 3);
-}`
-  };
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const io = new IntersectionObserver(es => es.forEach(e => {
-    if (!e.isIntersecting) return;
-    io.unobserve(e.target);
-    const el = e.target, txt = SNIP[el.dataset.lang]; let i = 0;
-    if (reduce) { el.textContent = txt; return; }
-    (function tick(){ el.textContent = txt.slice(0, ++i); if (i < txt.length) setTimeout(tick, 38 + Math.random()*55); })();
-  }), { threshold: 0.2 });
-  document.querySelectorAll(".bgc").forEach(p => io.observe(p));
-})();
-
 // theme toggle
 document.getElementById("theme").addEventListener("click", () => {
   const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
@@ -100,23 +60,114 @@ document.getElementById("theme").addEventListener("click", () => {
   try { localStorage.setItem("theme", next); } catch(e){}
 });
 
-// pointer light in the hero (fine pointers only)
+// pointer light: follows the cursor on every page (fine pointers only)
 (() => {
   if (!matchMedia("(hover:hover) and (pointer:fine)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-  const hero = document.querySelector(".hero"), route = document.querySelector(".route"), scene = document.querySelector(".scene");
+  const root = document.documentElement, glow = document.querySelector(".glow"),
+        hero = document.querySelector(".hero"), route = document.querySelector(".route"), scene = document.querySelector(".scene");
   let raf = 0, ev = null;
   const apply = () => {
-    raf = 0; const hr = hero.getBoundingClientRect();
-    hero.style.setProperty("--mx", (ev.clientX - hr.left) + "px");
-    hero.style.setProperty("--my", (ev.clientY - hr.top) + "px");
-    hero.style.setProperty("--ho", 1);
-    const rr = route.getBoundingClientRect();
-    route.style.setProperty("--rx", Math.max(0, Math.min(rr.width, ev.clientX - rr.left)) + "px");
-    const sr = scene.getBoundingClientRect();
-    const dx = (ev.clientX - (sr.left + sr.width/2)) / sr.width, dy = (ev.clientY - (sr.top + sr.height/2)) / sr.height;
-    scene.style.setProperty("--dx", Math.max(-1, Math.min(1, dx)) * 16);
-    scene.style.setProperty("--dy", Math.max(-1, Math.min(1, dy)) * 10);
+    raf = 0;
+    glow.style.setProperty("--gx", ev.clientX + "px");
+    glow.style.setProperty("--gy", ev.clientY + "px");
+    glow.style.setProperty("--go", 1);
+    const hr = hero.getBoundingClientRect();
+    const inHero = ev.clientY > hr.top - 60 && ev.clientY < hr.bottom + 60;
+    route.style.setProperty("--ho", inHero ? 1 : 0);
+    if (inHero) {
+      const rr = route.getBoundingClientRect();
+      route.style.setProperty("--rx", Math.max(0, Math.min(rr.width, ev.clientX - rr.left)) + "px");
+      const sr = scene.getBoundingClientRect();
+      const dx = (ev.clientX - (sr.left + sr.width/2)) / sr.width, dy = (ev.clientY - (sr.top + sr.height/2)) / sr.height;
+      scene.style.setProperty("--dx", Math.max(-1, Math.min(1, dx)) * 16);
+      scene.style.setProperty("--dy", Math.max(-1, Math.min(1, dy)) * 10);
+    }
   };
-  hero.addEventListener("pointermove", e => { ev = e; if (!raf) raf = requestAnimationFrame(apply); });
-  hero.addEventListener("pointerleave", () => { hero.style.setProperty("--ho", 0); scene.style.setProperty("--dx", 0); scene.style.setProperty("--dy", 0); });
+  addEventListener("pointermove", e => { ev = e; if (!raf) raf = requestAnimationFrame(apply); }, { passive: true });
+  root.addEventListener("pointerleave", () => glow.style.setProperty("--go", 0));
 })();
+
+// ---- code that never stops: typed blocks + falling streams ----
+const esc = s => s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const KW = new Set("async await const let var return if else for while new class public private static void int string using import from export function def lambda None True False throw try catch null this SELECT FROM WHERE JOIN ON AS GROUP BY ORDER LIMIT INSERT INTO VALUES UPDATE SET AND OR NOT with in is".split(" "));
+function hl(src){
+  return src.replace(/("(?:[^"\\\n]|\\.)*"?|'(?:[^'\\\n]|\\.)*'?)|(\/\/.*|#.*|--.*)|(\b\d+(?:\.\d+)?\b)|([A-Za-z_@][\w]*)(\()?|([<>&])/g,
+    (m,str,com,num,id,par,ang) => {
+      if (str) return `<i class="t-s">${esc(str)}</i>`;
+      if (com) return `<i class="t-c">${esc(com)}</i>`;
+      if (num) return `<i class="t-n">${num}</i>`;
+      if (ang) return esc(ang);
+      if (KW.has(id)) return `<i class="t-k">${id}</i>${par||""}`;
+      if (par) return `<i class="t-f">${id}</i>(`;
+      return id;
+    });
+}
+const POOL = {
+  cs: [
+`[HttpGet("{id}")]
+public async Task<Trip> Get(int id) =>
+    await _db.QueryFirstAsync<Trip>(sql, new { id });`,
+`var token = _jwt.Create(user.Id, role);
+return Ok(new { token, expires = 3600 });`,
+`public record Revenue(DateOnly Day, decimal Total);
+var rows = await _db.QueryAsync<Revenue>(sql);`],
+  py: [
+`@app.get("/rates")
+async def rates():
+    data = await fetch_all(["binance", "cnbc"])
+    return {"ok": True, "n": len(data)}`,
+`def portfolio_value(assets, rates):
+    return sum(a.amount * rates[a.symbol]
+               for a in assets)`,
+`for stop in route.stops:
+    eta = predict(stop, speed_kmh=32)
+    print(stop.name, eta)`],
+  sql: [
+`SELECT user_id, SUM(amount * rate) AS total
+FROM portfolio p
+JOIN rates r ON r.symbol = p.symbol
+GROUP BY user_id;`,
+`SELECT TOP 10 stop_id, COUNT(*) AS boardings
+FROM trips
+ORDER BY boardings DESC;`,
+`CREATE INDEX ix_booking_car_dates
+  ON bookings (car_id, start_date, end_date);`],
+  ts: [
+`export async function plan(from: Stop, to: Stop) {
+  const routes = raptor(await loadGraph(), from, to);
+  return routes.sort(byDuration).slice(0, 3);
+}`,
+`const { data } = await supabase
+  .from("appointments")
+  .select("*").eq("status", "open");`,
+`app.use(helmet());
+await app.listen(process.env.PORT ?? 3000);`]
+};
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// 1) typed blocks beside section headings: type, hold, erase, type something new
+document.querySelectorAll(".bgc").forEach(async el => {
+  const pool = POOL[el.dataset.pool]; let n = Math.floor(Math.random()*pool.length), visible = false;
+  if (reduceMotion) { el.innerHTML = hl(pool[0]); return; }
+  new IntersectionObserver(es => visible = es[0].isIntersecting, { threshold: 0.1 }).observe(el);
+  while (true) {
+    const txt = pool[n++ % pool.length];
+    for (let i = 1; i <= txt.length; i++) {
+      while (!visible) await sleep(300);
+      el.innerHTML = hl(txt.slice(0, i)); await sleep(28 + Math.random()*50);
+    }
+    await sleep(3800);
+    const lines = txt.split("\n");
+    for (let k = lines.length - 1; k >= 0; k--) { el.innerHTML = hl(lines.slice(0, k).join("\n")); await sleep(160); }
+    await sleep(700);
+  }
+});
+
+// 2) endless streams in the left and right gutters
+document.querySelectorAll(".rain-in").forEach(el => {
+  const all = Object.values(POOL).flat();
+  const order = all.map((s, i) => [Math.sin(i * 12.9898 + Number(el.dataset.seed) * 78.233), s]).sort((a, b) => a[0] - b[0]).map(x => x[1]);
+  const html = hl(order.join("\n\n") + "\n\n");
+  el.innerHTML = html + html;
+});

@@ -15,6 +15,9 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<div class="glow" aria-hidden="true"></div>
+<div class="rain rain-l" aria-hidden="true"><div class="rain-in" data-seed="0"></div></div>
+<div class="rain rain-r" aria-hidden="true"><div class="rain-in" data-seed="1"></div></div>
 <a class="skip" href="#projeler" data-i18n="skip">İçeriğe geç</a>
 
 <header class="top">
@@ -55,15 +58,15 @@
     <li class="next"><span class="yr">2027</span><span class="dot"></span><b data-i18n="r5">Mezuniyet</b><small data-i18n="r5s">Sıradaki durak: ekibiniz</small></li>
   </ol>
   <div class="scene-wrap">
-<svg class="scene" viewBox="0 0 640 352" role="img" aria-labelledby="sc-t" xmlns="http://www.w3.org/2000/svg">
-<title id="sc-t">Berkay iki monitörlü masasında çalışıyor: bir ekranda yapay zekaya araştırma yaptırıyor, diğerinde kod yazıyor</title>
+<svg class="scene" viewBox="0 0 640 400" role="img" aria-labelledby="sc-t" xmlns="http://www.w3.org/2000/svg">
+<title id="sc-t">Berkay arkadan görünüyor: iki monitörün karşısında oturmuş, birinde yapay zekaya araştırma yaptırıyor, diğerinde kod yazıyor</title>
 <g stroke-linejoin="round" stroke-linecap="round">
-<circle class="bd" cx="330" cy="170" r="160" fill="#E2E7EE"/>
-<ellipse class="fl" cx="300" cy="344" rx="290" ry="6" fill="#C9D0DB"/>
+<circle class="bd" cx="320" cy="176" r="168" fill="#E2E7EE"/>
+<ellipse class="fl" cx="320" cy="390" rx="290" ry="6" fill="#C9D0DB"/>
 <!-- desk -->
-<rect x="34" y="262" width="10" height="80" fill="currentColor"/><rect x="368" y="262" width="10" height="80" fill="currentColor"/>
-<rect x="10" y="240" width="540" height="14" rx="7" fill="currentColor"/>
-<!-- monitor A: AI research -->
+<rect x="44" y="226" width="10" height="158" fill="currentColor"/><rect x="586" y="226" width="10" height="158" fill="currentColor"/>
+<rect x="20" y="208" width="600" height="18" rx="9" fill="currentColor"/>
+<g transform="translate(50,-32)">
 <rect x="112" y="210" width="16" height="24" fill="currentColor"/><rect x="88" y="230" width="64" height="10" rx="5" fill="currentColor"/>
 <rect x="20" y="60" width="200" height="152" rx="10" fill="currentColor"/>
 <rect x="28" y="68" width="184" height="136" rx="4" fill="#FBFCFD"/>
@@ -79,44 +82,38 @@
 <g class="ln" style="--i:3"><circle cx="40" cy="169" r="2.4" fill="#E89B00" class="pulse"/><text x="50" y="172" font-size="8" fill="#43526B">Kaynaklar özetleniyor…</text></g>
 <g class="ln" style="--i:4" font-size="6.8" fill="#0F1E33"><rect x="36" y="178" width="46" height="11" rx="5.5" fill="#E8EDF4"/><text x="42" y="186">arxiv.org</text><rect x="86" y="178" width="52" height="11" rx="5.5" fill="#E8EDF4"/><text x="92" y="186">ibb.gov.tr</text><rect x="142" y="178" width="40" height="11" rx="5.5" fill="#E8EDF4"/><text x="148" y="186">gtfs.org</text></g>
 <rect x="36" y="192" width="168" height="8" rx="4" fill="#fff" stroke="#CBD3DF"/>
-<!-- monitor B: code -->
+</g>
+<g transform="translate(138,-32)">
 <rect x="324" y="210" width="16" height="24" fill="currentColor"/><rect x="300" y="230" width="64" height="10" rx="5" fill="currentColor"/>
 <rect x="232" y="60" width="200" height="152" rx="10" fill="currentColor"/>
 <rect x="240" y="68" width="184" height="136" rx="4" fill="#14243D"/>
 <rect x="240" y="68" width="184" height="14" fill="#0A1526"/>
 <circle cx="248" cy="75" r="2.4" fill="#3178C6"/><text x="255" y="78" font-size="7" fill="#9FB0CC">reservation.controller.ts</text>
 <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="500"><g class="ln" style="--i:0"><text x="248" y="100" fill="#3F5273" font-size="7">1</text><text x="262" y="100" font-size="8.2"><tspan fill="#C792EA">@Get</tspan><tspan fill="#D6DEEB">(</tspan><tspan fill="#5FD3A5">':id'</tspan><tspan fill="#D6DEEB">)</tspan></text></g><g class="ln" style="--i:1"><text x="248" y="112" fill="#3F5273" font-size="7">2</text><text x="262" y="112" font-size="8.2"><tspan fill="#7FB2FF">async </tspan><tspan fill="#FFC66B">findOne</tspan><tspan fill="#D6DEEB">(id) {</tspan></text></g><g class="ln" style="--i:2"><text x="248" y="124" fill="#3F5273" font-size="7">3</text><text x="272" y="124" font-size="8.2"><tspan fill="#7FB2FF">const </tspan><tspan fill="#D6DEEB">res = </tspan><tspan fill="#7FB2FF">await this</tspan></text></g><g class="ln" style="--i:3"><text x="248" y="136" fill="#3F5273" font-size="7">4</text><text x="282" y="136" font-size="8.2"><tspan fill="#D6DEEB">.</tspan><tspan fill="#FFC66B">reservation</tspan><tspan fill="#D6DEEB">.</tspan><tspan fill="#FFC66B">find</tspan><tspan fill="#D6DEEB">(id);</tspan></text></g><g class="ln" style="--i:4"><text x="248" y="148" fill="#3F5273" font-size="7">5</text><text x="272" y="148" font-size="8.2"><tspan fill="#7FB2FF">if </tspan><tspan fill="#D6DEEB">(!res) </tspan><tspan fill="#7FB2FF">throw</tspan></text></g><g class="ln" style="--i:5"><text x="248" y="160" fill="#3F5273" font-size="7">6</text><text x="282" y="160" font-size="8.2"><tspan fill="#7FB2FF">new </tspan><tspan fill="#FFC66B">NotFound</tspan><tspan fill="#D6DEEB">();</tspan></text></g><g class="ln" style="--i:6"><text x="248" y="172" fill="#3F5273" font-size="7">7</text><text x="272" y="172" font-size="8.2"><tspan fill="#7FB2FF">return </tspan><tspan fill="#D6DEEB">res;</tspan></text></g><g class="ln" style="--i:7"><text x="248" y="184" fill="#3F5273" font-size="7">8</text><text x="262" y="184" font-size="8.2"><tspan fill="#D6DEEB">}</tspan></text></g><g class="ln" style="--i:8"><text x="248" y="196" fill="#3F5273" font-size="7">9</text></g><rect class="cur" x="262" y="188" width="4" height="10" fill="#fff"/></g>
-<!-- keyboard -->
-<rect x="448" y="234" width="48" height="6" rx="3" fill="#B7C0CE" stroke="currentColor" stroke-width="2"/>
-<!-- character -->
-<g transform="translate(56,-24)">
-<rect x="492" y="226" width="16" height="78" rx="8" fill="#D93A2E" stroke="currentColor" stroke-width="3"/>
-<rect x="460" y="312" width="6" height="40" fill="currentColor"/><path d="M424 354h78" stroke="currentColor" stroke-width="5"/>
-<circle cx="426" cy="358" r="5" fill="currentColor"/><circle cx="463" cy="358" r="5" fill="currentColor"/><circle cx="500" cy="358" r="5" fill="currentColor"/>
-<rect x="394" y="294" width="62" height="20" rx="10" fill="#2B3A55" stroke="currentColor" stroke-width="3"/>
-<rect x="388" y="302" width="18" height="50" rx="9" fill="#2B3A55" stroke="currentColor" stroke-width="3"/>
-<ellipse cx="394" cy="356" rx="17" ry="6" fill="currentColor"/>
-<rect x="424" y="298" width="86" height="14" rx="7" fill="currentColor"/>
-<path d="M424 302Q418 252 444 240L474 240Q502 252 498 302Z" fill="#fff" stroke="currentColor" stroke-width="3"/>
-<path d="M446 242Q459 258 472 242" fill="none" stroke="currentColor" stroke-width="3"/>
-<path d="M445 252L437 284L414 264" fill="none" stroke="currentColor" stroke-width="19"/>
-<path d="M445 252L437 284L414 264" fill="none" stroke="#fff" stroke-width="13"/>
-<circle cx="411" cy="262" r="7" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/>
-<g class="head">
-<rect x="445" y="222" width="26" height="22" rx="8" fill="#D9A07C" stroke="currentColor" stroke-width="3"/>
-<path d="M447 243Q459 254 471 243" fill="none" stroke="#B7C0CE" stroke-width="2"/>
-<circle cx="487" cy="198" r="6" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/>
-<ellipse cx="457" cy="194" rx="31" ry="35" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/>
-<path d="M428 200Q430 230 457 236Q484 230 486 200Q482 218 457 220Q432 218 428 200Z" fill="#8C6A57" opacity=".45"/>
-<path d="M429 204Q434 228 457 231Q480 228 485 204Q478 222 457 223Q436 222 429 204Z" fill="#3B2D26"/>
-<path d="M447 212Q457 208 467 212Q457 214 447 212Z" fill="#3B2D26"/>
-<path d="M451 218Q457 220 463 218" fill="none" stroke="#B9735C" stroke-width="2.2"/>
-<path d="M424 190Q418 158 440 148Q458 138 478 148Q496 158 490 190Q486 168 470 164Q448 160 432 170Q426 176 424 190Z" fill="#1A1411" stroke="currentColor" stroke-width="3"/>
-<path d="M432 152Q446 136 466 142Q484 146 488 160" fill="#1A1411" stroke="currentColor" stroke-width="3"/>
-<path d="M436 180L451 177M463 177L478 180" stroke="#1A1411" stroke-width="4.5"/>
-<g class="eyes"><circle cx="444" cy="190" r="5" fill="#fff"/><circle cx="470" cy="190" r="5" fill="#fff"/><circle cx="442.5" cy="190" r="2.6" fill="#4A2C17"/><circle cx="468.5" cy="190" r="2.6" fill="#4A2C17"/></g>
-<path d="M455 194Q452 202 457 203" fill="none" stroke="#B5805F" stroke-width="2"/>
 </g>
+<!-- keyboard + mouse on the desk -->
+<rect x="236" y="196" width="168" height="12" rx="4" fill="#B7C0CE" stroke="currentColor" stroke-width="2.5"/>
+<path d="M246 200.2H394M246 204.4H394" stroke="#7F8CA2" stroke-width="2" stroke-dasharray="5 3"/>
+<ellipse cx="432" cy="202" rx="8" ry="6" fill="#B7C0CE" stroke="currentColor" stroke-width="2.5"/>
+<!-- chair (seen from behind) -->
+<rect x="316" y="340" width="8" height="32" fill="currentColor"/><path d="M262 374h116" stroke="currentColor" stroke-width="5"/>
+<circle cx="264" cy="378" r="5" fill="currentColor"/><circle cx="320" cy="378" r="5" fill="currentColor"/><circle cx="376" cy="378" r="5" fill="currentColor"/>
+<rect x="262" y="326" width="116" height="16" rx="8" fill="currentColor"/>
+<!-- character, back view -->
+<g class="body">
+<path d="M268 330Q262 262 280 232Q320 212 360 232Q378 262 372 330Z" fill="#fff" stroke="currentColor" stroke-width="3"/>
+<path d="M320 236V262" stroke="#C9D0DB" stroke-width="2.5"/>
+<g class="head">
+<rect x="306" y="188" width="28" height="34" rx="9" fill="#D9A07C" stroke="currentColor" stroke-width="3"/>
+<circle cx="289" cy="176" r="7" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/><circle cx="351" cy="176" r="7" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/>
+<path d="M292 186Q294 200 306 204M348 186Q346 200 334 204" fill="none" stroke="#3B2D26" stroke-width="5"/>
+<path d="M289 174Q287 134 320 130Q353 134 351 174Q350 192 320 196Q290 192 289 174Z" fill="#1A1411" stroke="currentColor" stroke-width="3"/>
+<path d="M300 150Q318 140 340 152M298 166Q320 158 342 168" fill="none" stroke="#33261F" stroke-width="3"/>
+</g>
+<path d="M306 224Q320 234 334 224" fill="none" stroke="currentColor" stroke-width="3"/>
+<rect x="278" y="262" width="84" height="70" rx="20" fill="#D93A2E" stroke="currentColor" stroke-width="3"/>
+<g class="arm l"><path d="M284 240L254 264L276 207" fill="none" stroke="currentColor" stroke-width="19"/><path d="M284 240L254 264L276 207" fill="none" stroke="#fff" stroke-width="13"/><circle cx="277" cy="204" r="7" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/></g>
+<g class="arm r"><path d="M356 240L386 264L364 207" fill="none" stroke="currentColor" stroke-width="19"/><path d="M356 240L386 264L364 207" fill="none" stroke="#fff" stroke-width="13"/><circle cx="363" cy="204" r="7" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/></g>
 </g>
 </g>
 </svg>
@@ -125,7 +122,7 @@
 
 <!-- PROJECTS -->
 <section id="projeler" class="sec" aria-labelledby="h-projeler">
-  <pre class="bgc" data-lang="cs" aria-hidden="true"></pre>
+  <pre class="bgc" data-pool="cs" aria-hidden="true"></pre>
   <h2 id="h-projeler" data-i18n="h_projects">Projeler</h2>
   <p class="sec-intro" data-i18n="projects_intro">Dördü de uçtan uca: tasarım, veritabanı, API, arayüz ve yayın.</p>
 
@@ -194,7 +191,7 @@
 
 <!-- EXPERIENCE -->
 <section id="deneyim" class="sec" aria-labelledby="h-exp">
-  <pre class="bgc" data-lang="py" aria-hidden="true"></pre>
+  <pre class="bgc" data-pool="py" aria-hidden="true"></pre>
   <h2 id="h-exp" data-i18n="h_exp">Deneyim</h2>
   <div class="exp">
     <div class="exp-head">
@@ -211,7 +208,7 @@
 
 <!-- SKILLS -->
 <section id="yetenekler" class="sec" aria-labelledby="h-skills">
-  <pre class="bgc" data-lang="sql" aria-hidden="true"></pre>
+  <pre class="bgc" data-pool="sql" aria-hidden="true"></pre>
   <h2 id="h-skills" data-i18n="h_skills">Teknik yetkinlikler</h2>
   <div class="skills">
     <div><h3 data-i18n="s_lang">Diller</h3><p>C#, Python, TypeScript, JavaScript, Java, SQL</p></div>
@@ -242,7 +239,7 @@
 
 <!-- CONTACT -->
 <section id="iletisim" class="end" aria-labelledby="h-contact">
-  <pre class="bgc" data-lang="ts" aria-hidden="true"></pre>
+  <pre class="bgc" data-pool="ts" aria-hidden="true"></pre>
   <p class="end-kicker" data-i18n="end_kicker">Sıradaki durak</p>
   <h2 id="h-contact" data-i18n="end_h">Birlikte çalışalım.</h2>
   <p class="end-text" data-i18n="end_text">Gönüllü staj fırsatı arıyorum; mezuniyet sonrası tam zamanlı çalışmaya da açığım. Yazın, konuşalım.</p>
