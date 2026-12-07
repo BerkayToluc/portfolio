@@ -304,7 +304,7 @@ body,.proj,.top{transition:background-color .3s,color .3s}
 .pd-next a:last-child{text-align:right;border-left:0;border-right:8px solid var(--c)}
 .pd-next a:hover{background:color-mix(in srgb,var(--c) 9%,var(--card))}
 .pd-next small{color:var(--muted);font-weight:600}.pd-next b{font-size:1.15rem;font-stretch:108%}
-dialog.lb{border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh;overflow:visible}
+dialog.lb{margin:auto;border:0;padding:0;background:transparent;max-width:min(1100px,94vw);max-height:92vh;overflow:visible}
 dialog.lb::backdrop{background:rgba(5,10,20,.82)}
 .lb img{display:block;max-width:100%;max-height:88vh;border-radius:12px}
 .lb-x{position:absolute;top:-14px;right:-14px;width:36px;height:36px;border-radius:50%;border:0;background:#fff;color:#0F1E33;font-size:1.4rem;line-height:1;cursor:pointer}
