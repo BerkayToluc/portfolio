@@ -74,7 +74,13 @@ window.PROJECTS = [
         { tr: "Yayın: web Vercel'de, API Google Cloud Run'da, veritabanı Neon'da; e-postalar Resend ile gönderilir.", en: "Deployment: the web app on Vercel, the API on Google Cloud Run, the database on Neon; emails are sent with Resend." }
       ]}
     ],
-    images: []
+    images: [
+      { src: "assets/shots/nv-anasayfa.png", alt: { tr: "Novera Mobility ana sayfası", en: "Novera Mobility home page" }, cap: { tr: "Ana sayfa: kampanya şeridi ve araç kiralama girişi", en: "Home: campaign banner and the entry to car rental" } },
+      { src: "assets/shots/nv-rezervasyon.png", alt: { tr: "Rezervasyon özeti sayfası", en: "Reservation summary page" }, cap: { tr: "Rezervasyon özeti: araç tutma süresi, fiyat özeti, puanla ödeme ve kampanya kodu", en: "Reservation summary: vehicle hold timer, price summary, paying with points and a promo code" } },
+      { src: "assets/shots/nv-hesap.png", alt: { tr: "Müşteri hesap sayfası, e-posta gizlenmiş", en: "Customer account page, email hidden" }, cap: { tr: "Müşteri hesabı: rezervasyonlar, puanlar, ayarlar (e-posta gizlendi)", en: "Customer account: reservations, points and settings (email hidden)" } },
+      { src: "assets/shots/nv-bayiler.png", alt: { tr: "Yönetim paneli bayiler listesi", en: "Admin panel dealer list" }, cap: { tr: "Yönetim paneli: bayiler, araç modelleri, rezervasyonlar, faturalar ve daha fazlası", en: "Admin panel: dealers, vehicle models, reservations, invoices and more" } },
+      { src: "assets/shots/nv-filo.png", alt: { tr: "Kurumsal filo araçları sayfası", en: "Corporate fleet vehicles page" }, cap: { tr: "Kurumsal filo: araçlar, personel, zimmet, canlı takip ve raporlar", en: "Corporate fleet: vehicles, staff, assignments, live tracking and reports" } }
+    ]
   },
   {
     id: "psikolog", letter: "P", color: "blue",
