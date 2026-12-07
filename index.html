@@ -141,68 +141,12 @@
 <section id="projeler" class="sec" aria-labelledby="h-projeler">
   <pre class="bgc" data-pool="cs" aria-hidden="true"></pre>
   <h2 id="h-projeler" data-i18n="h_projects">Projeler</h2>
-  <p class="sec-intro" data-i18n="projects_intro">Dördü de uçtan uca: tasarım, veritabanı, API, arayüz ve yayın.</p>
+  <p class="sec-intro" data-i18n="projects_intro">Dördü de uçtan uca: tasarım, veritabanı, API, arayüz ve yayın. Üzerine gelince özeti, tıklayınca ayrıntıları görürsün.</p>
 
-  <div class="lines">
-    <article class="proj" style="--c:var(--green)">
-      <div class="badge" aria-hidden="true">M</div>
-      <div class="body">
-        <h3>MBT Finans Terminali</h3>
-        <p class="when" data-i18n="w1">Şubat – Nisan 2026</p>
-        <p class="what" data-i18n="p1_what">Döviz, altın ve kripto varlıklarını anlık izleyen, portföy değerini güncel kurlarla hesaplayan finans platformu.</p>
-        <ul>
-          <li data-i18n="p1_a">Kullanıcılar portföy değerlerini güncel kurlar üzerinden gerçek zamanlı hesaplayabiliyor. Veriler Binance, Truncgil ve CNBC kaynaklarından geliyor; sunucu işlemleri arasında paylaşılan bir önbellek veri çakışmasını önlüyor.</li>
-          <li data-i18n="p1_b">Veri çekme ve backend tarafını Python, Flask, BeautifulSoup ve Requests ile yazdım. Kullanıcı kaydı ve portföy yönetimi Supabase (PostgreSQL) üzerinde. Arayüz HTML5, CSS3, Bootstrap ve Chart.js; yayın Render üzerinde.</li>
-        </ul>
-        <ul class="chips" aria-label="Teknolojiler"><li>Python</li><li>Flask</li><li>Supabase</li><li>PostgreSQL</li><li>Chart.js</li><li>Bootstrap</li><li>Render</li></ul>
-        <p class="links"><a href="https://berkay-exchange-app.onrender.com" target="_blank" rel="noopener" data-i18n="l_live">Canlı siteyi aç</a><a href="https://github.com/BerkayToluc/doviz-projem" target="_blank" rel="noopener" data-i18n="l_code">Kaynak kod</a></p>
-      </div>
-    </article>
-
-    <article class="proj" style="--c:var(--amber)">
-      <div class="badge" aria-hidden="true">N</div>
-      <div class="body">
-        <h3>Novera Mobility</h3>
-        <p class="when" data-i18n="w2">Ekim – Kasım 2026</p>
-        <p class="what" data-i18n="p2_what">Kurgusal bir araç kiralama şirketi için iki kişilik ekiple, öğrenme projesi olarak kurduğumuz Türkçe ve İngilizce web sitesi ve rezervasyon sistemi.</p>
-        <ul>
-          <li data-i18n="p2_a">Arka yüzü ben, ön yüzü ekip arkadaşım yazdı. Müsaitlik araması, çakışma kontrollü rezervasyon, kampanya kodu, sadakat puanı, çoklu para birimi ve kurumsal teklif talepleri var.</li>
-          <li data-i18n="p2_b">NestJS, TypeScript, Prisma ve PostgreSQL ile yazdım. REST API'leri Swagger ile belgeledim; e-posta ve Google ile kimlik doğrulamayı kurdum. Jest ile test ettim, GitHub Actions CI ve PR tabanlı ekip akışında çalıştım.</li>
-        </ul>
-        <ul class="chips" aria-label="Teknolojiler"><li>Node.js</li><li>NestJS</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li><li>Swagger</li><li>Jest</li><li>GitHub Actions</li></ul>
-        <p class="links"><a href="https://novera-mobility.vercel.app" target="_blank" rel="noopener" data-i18n="l_live">Canlı siteyi aç</a><a href="https://github.com/BerkayToluc/Novera-Mobility" target="_blank" rel="noopener" data-i18n="l_code">Kaynak kod</a></p>
-      </div>
-    </article>
-
-    <article class="proj" style="--c:var(--blue)">
-      <div class="badge" aria-hidden="true">P</div>
-      <div class="body">
-        <h3 data-i18n="p3_title">Psikolog web platformu ve yönetim paneli</h3>
-        <p class="when" data-i18n="w3">Nisan – Mayıs 2026</p>
-        <p class="what" data-i18n="p3_what">ABD'de hizmet veren bir klinik psikolog için online formlar, klinik ölçekler ve randevu modülü olan kurumsal site.</p>
-        <ul>
-          <li data-i18n="p3_a">Randevu modülü saat dilimine uyumlu. Yönetim panelinden güncellenebilen TR/EN site; baştan sona ben geliştirdim.</li>
-          <li data-i18n="p3_b">Next.js, TypeScript, Tailwind CSS, next-intl ve Supabase (PostgreSQL, Auth) kullandım. Calendly API'yi entegre ettim, Vercel CI/CD ile yayına aldım.</li>
-        </ul>
-        <ul class="chips" aria-label="Teknolojiler"><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Supabase</li><li>next-intl</li><li>Calendly API</li><li>Vercel</li></ul>
-        <p class="links"><a href="https://psikologgokcesakli.com" target="_blank" rel="noopener" data-i18n="l_live">Canlı siteyi aç</a><a href="https://github.com/BerkayToluc/klinik-admin-panel" target="_blank" rel="noopener" data-i18n="l_code">Kaynak kod</a></p>
-      </div>
-    </article>
-
-    <article class="proj" style="--c:var(--red)">
-      <div class="badge" aria-hidden="true">S</div>
-      <div class="body">
-        <h3>SmartTransit</h3>
-        <p class="when" data-i18n="w4">Eylül 2026'den beri</p>
-        <p class="what" data-i18n="p4_what">İstanbul'da metro, tramvay, Marmaray, vapur, metrobüs ve otobüsü tek aramada birleştiren aktarmalı rota planlayıcı.</p>
-        <ul>
-          <li data-i18n="p4_a">Kendi yazdığım RAPTOR tabanlı rota motoru resmî tarife verisi üzerinde çalışıyor. Seçenekler süreyle orantılı renkli şeritlerle gösteriliyor; İETT canlı otobüs konumu katmanı yerelde çalışıyor.</li>
-          <li data-i18n="p4_b">Backend FastAPI, SQLAlchemy ve PostgreSQL ile; GTFS verisini işleyen ETL hattını da ben yazdım. Arayüz Next.js, React ve Google Maps ile, TR/EN ve açık/koyu tema destekli. 497 backend testi ve GitHub Actions CI var.</li>
-        </ul>
-        <ul class="chips" aria-label="Teknolojiler"><li>FastAPI</li><li>RAPTOR</li><li>SQLAlchemy</li><li>PostgreSQL</li><li>GTFS ETL</li><li>Next.js</li><li>Google Maps API</li><li>pytest</li></ul>
-        <p class="links"><a href="https://smart-transit-alpha.vercel.app" target="_blank" rel="noopener" data-i18n="l_demo">Demoyu aç</a><a href="https://github.com/BerkayToluc/smart-transit" target="_blank" rel="noopener" data-i18n="l_code">Kaynak kod</a></p>
-      </div>
-    </article>
+  <div class="plist" id="plist">
+    <noscript>
+      <p><a href="project.html?p=mbt">MBT Finans Terminali</a> · <a href="project.html?p=novera">Novera Mobility</a> · <a href="project.html?p=psikolog">Psikolog Web Platformu</a> · <a href="project.html?p=transit">SmartTransit</a></p>
+    </noscript>
   </div>
 </section>
 
@@ -270,5 +214,7 @@
 
 <footer class="foot"><span>© <span id="yil">2026</span> Muhammed Berkay Toluç</span></footer>
 <script src="script.js"></script>
+<script src="projects-data.js"></script>
+<script src="projects.js"></script>
 </body>
 </html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<script>try{var t=localStorage.getItem("theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");document.documentElement.dataset.theme=t}catch(e){}</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proje — Muhammed Berkay Toluç</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%230F1E33'/><text x='16' y='22' font-size='17' font-weight='800' text-anchor='middle' fill='white' font-family='Arial'>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<div class="rain rain-l" aria-hidden="true"><div class="rain-in" data-seed="0"></div></div>
+<div class="rain rain-r" aria-hidden="true"><div class="rain-in" data-seed="1"></div></div>
+<header class="top">
+  <a class="brand" href="index.html" aria-label="Berkay Toluç"><span class="bullet">B</span><span>Berkay Toluç</span></a>
+  <nav aria-label="Ana menü">
+    <a href="index.html#projeler" data-i18n="nav_projects">Projeler</a>
+    <a href="index.html#deneyim" data-i18n="nav_exp">Deneyim</a>
+    <a href="index.html#yetenekler" data-i18n="nav_skills">Yetenekler</a>
+    <a href="index.html#iletisim" data-i18n="nav_contact">İletişim</a>
+  </nav>
+  <button class="theme" id="theme" type="button" aria-label="Tema / Theme" title="Tema / Theme"><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v3M12 19.5v3M1.5 12h3M19.5 12h3M4.6 4.6l2.1 2.1M17.3 17.3l2.1 2.1M4.6 19.4l2.1-2.1M17.3 6.7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg></button>
+  <button class="lang" id="lang" type="button" aria-label="Switch language / Dili değiştir">EN</button>
+</header>
+<main id="pd-root" class="pd"></main>
+<footer class="foot"><span>© <span id="yil">2026</span> Muhammed Berkay Toluç</span></footer>
+<script src="script.js"></script>
+<script src="projects-data.js"></script>
+<script src="projects.js"></script>
+</body>
+</html>
