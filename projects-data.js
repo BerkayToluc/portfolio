@@ -144,7 +144,7 @@ window.PROJECTS = [
     logo: "assets/logos/transit.svg",
     live: "https://smart-transit-alpha.vercel.app",
     repo: "https://github.com/BerkayToluc/smart-transit",
-    dates: { tr: "Eylül 2026'dan beri", en: "Since September 2026" },
+    dates: { tr: "Eylül – Aralık 2026", en: "September – December 2026" },
     role: { tr: "Rota motoru, veri hattı, API ve arayüz", en: "Routing engine, data pipeline, API and interface" },
     tagline: {
       tr: "İstanbul'da metro, tramvay, Marmaray, vapur, metrobüs ve otobüsü tek aramada birleştiren aktarmalı rota planlayıcı.",
@@ -162,7 +162,7 @@ window.PROJECTS = [
         { tr: "Adım adım yol tarifi: hangi duraktan binileceği, kaç durak gidileceği, nerede inileceği ve yürüme süreleri. Yenikapı, Üsküdar, Kadıköy gibi noktalarda gerçekçi yürüme aktarmaları var.", en: "Step-by-step directions: where to board, how many stops, where to get off, and walking times, with realistic walking transfers at places like Yenikapı, Üsküdar and Kadıköy." },
         { tr: "Durak sayfaları ve yaklaşan seferler, İETT hat duyuruları, resmî tatillerde Pazar tarifesi.", en: "Stop pages with upcoming departures, İETT line announcements, and the Sunday timetable on public holidays." },
         { tr: "Arayüz: Türkçe/İngilizce, açık/koyu tema, telefonda sürüklenebilir alt çekmece, ana ekrana eklenebilir uygulama (PWA) ve klavyeyle gezinme.", en: "Interface: Turkish/English, light/dark themes, a draggable bottom sheet on phones, an installable app (PWA) and keyboard navigation." },
-        { tr: "Canlı otobüs konumu: İETT servisiyle otobüslerin anlık konumu, durağa kalan süre ve gecikme gösterilir. Bu katman yerelde çalışır; yayındaki demoda, İETT servisi yurt dışı bulut sunucularından bağlantı kabul etmediği için kapalıdır.", en: "Live bus positions: the İETT service provides each bus's live position, minutes to a stop and delay. This layer works locally; in the hosted demo it is switched off because the İETT service refuses connections from cloud servers abroad." }
+        { tr: "Canlı otobüs konumu: İETT servisiyle otobüslerin anlık konumu, durağa kaç dakika kaldığı ve gecikme gösterilir. Bu özellik kodda tamamen var ve yerelde çalışıyor; ancak yayındaki sitede kapalı, çünkü İETT servisi yurt dışı bulut sunucularından gelen bağlantıları kabul etmiyor.", en: "Live bus positions: the İETT service provides each bus's live position, how many minutes until it reaches a stop, and delay. The feature is fully implemented and works locally, but it is switched off on the live site because the İETT service does not accept connections from cloud servers abroad." }
       ]},
       { h: { tr: "Teknik yapı", en: "How it works" }, items: [
         { tr: "Rota motoru saf Python ile yazılmış RAPTOR algoritması. Duraklar, seferler ve yürüme aktarmaları bellekte bir grafta tutulur; bir sorgu yaklaşık bir saniyede cevaplanır.", en: "The routing engine is the RAPTOR algorithm written in pure Python. Stops, trips and walking transfers are kept in an in-memory graph, and a query is answered in about a second." },
