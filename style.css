@@ -251,3 +251,11 @@ body,.proj,.top{transition:background-color .3s,color .3s}
 .rain-in,.bgc{opacity:.62}
 :root{--bgc-o:.62}[data-theme="dark"]{--bgc-o:.62}
 .bgc{opacity:var(--bgc-o)}
+
+/* RGB keyboard */
+.scene .keys,.scene .glowk{animation:rgb 7s linear infinite}
+.scene .glowk{filter:blur(5px);opacity:.7}
+@keyframes rgb{to{filter:hue-rotate(360deg)}}
+.scene .glowk{animation-name:rgbglow}
+@keyframes rgbglow{from{filter:blur(5px) hue-rotate(0)}to{filter:blur(5px) hue-rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.scene .keys,.scene .glowk{animation:none}}
