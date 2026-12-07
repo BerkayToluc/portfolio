@@ -49,8 +49,9 @@ a{color:inherit}
 .hero{max-width:var(--max);margin:0 auto;padding:clamp(40px,7vw,96px) var(--pad) 40px}
 .hero-grid{display:grid;grid-template-columns:1fr minmax(200px,300px);gap:clamp(24px,5vw,72px);align-items:end}
 .role{font-weight:600;color:var(--muted);margin-bottom:14px}
-h1{font-size:clamp(3.6rem,13vw,10.5rem);line-height:.86;font-weight:900;font-stretch:125%;letter-spacing:-.035em}
-.lede{max-width:34em;margin-top:28px;font-size:clamp(1.1rem,1.6vw,1.3rem);line-height:1.55}
+h1{font-size:clamp(2.7rem,8.2vw,6.1rem);line-height:.9;font-weight:900;font-stretch:125%;letter-spacing:-.03em}
+.lede{max-width:38em;margin-top:26px;font-size:clamp(1rem,1.3vw,1.12rem);line-height:1.6}
+.lede-2{display:block;margin-top:.8em}
 .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .btn{display:inline-block;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:999px;border:2px solid var(--ink);transition:background .15s,color .15s}
 .btn:hover{background:var(--ink);color:var(--on-ink)}
