@@ -33,7 +33,13 @@ window.PROJECTS = [
         { tr: "Arayüz HTML5, CSS3, Bootstrap 5 ve Chart.js ile yazıldı; uygulama Render üzerinde yayında.", en: "The interface uses HTML5, CSS3, Bootstrap 5 and Chart.js; the app is deployed on Render." }
       ]}
     ],
-    images: []
+    images: [
+      { src: "assets/shots/mbt-anasayfa.png", alt: { tr: "MBT Finans Terminali ana sayfası, koyu tema", en: "MBT Finans Terminali home page, dark theme" }, cap: { tr: "Ana sayfa: kayan fiyat şeridi, portföy özeti, ekonomik takvim ve piyasa haberleri", en: "Home: price ticker, portfolio summary, economic calendar and market news" } },
+      { src: "assets/shots/mbt-doviz.png", alt: { tr: "Döviz sayfası: çevirici ve canlı kurlar", en: "Currency page: converter and live rates" }, cap: { tr: "Döviz: TL çevirici, çapraz kur ve canlı kur listesi", en: "Currencies: TRY converter, cross rates and live rate list" } },
+      { src: "assets/shots/mbt-emtia.png", alt: { tr: "Emtia sayfası, açık tema", en: "Commodities page, light theme" }, cap: { tr: "Emtia: altın türleri, gümüş, petrol ve bakır; açık tema", en: "Commodities: gold types, silver, oil and copper; light theme" } },
+      { src: "assets/shots/mbt-kripto.png", alt: { tr: "Kripto sayfası, açık tema", en: "Crypto page, light theme" }, cap: { tr: "Kripto: çevirici, USDT bazlı fiyatlar ve canlı grafik", en: "Crypto: converter, USDT prices and live chart" } },
+      { src: "assets/shots/mbt-portfoy.png", alt: { tr: "Portföy sayfası: dağılım, gelişim grafiği ve son işlemler", en: "Portfolio page: allocation, performance chart and recent transactions" }, cap: { tr: "Portföy: varlık dağılımı, değer gelişimi grafiği ve son işlemler", en: "Portfolio: asset allocation, value chart and recent transactions" } }
+    ]
   },
   {
     id: "novera", letter: "N", color: "amber",
