@@ -1,7 +1,7 @@
 const EN = {
   skip:"Skip to content", nav_projects:"Projects", nav_exp:"Experience", nav_skills:"Skills", nav_contact:"Contact",
   role:"Full-Stack Developer · Istanbul",
-  lede:"I build the whole line, from database to interface. With C# (ASP.NET Core), Python and React/Next.js I've shipped applications that run live for real clients.",
+  lede:"Fourth-year student of Information Systems and Technologies at Istanbul Okan University, and a Full-Stack Developer. I build end-to-end web applications with C# (ASP.NET Core), Python, Node.js and React/Next.js. I write REST APIs with ASP.NET Core, FastAPI and NestJS (Node.js), and design databases on MS SQL Server and PostgreSQL.<span class=\"lede-2\">I have worked with real clients. I took part in teamwork in a two-person team, working with pull requests and code review. I use AI-assisted development tools effectively.</span>",
   cta_work:"See the projects", cta_mail:"Send an email",
   status:"Open to internships and part-time roles", photo_alt:"Portrait of Berkay Toluç", route_aria:"Education and career path",
   r1:"Okan University", r1s:"Information Systems and Technologies",
