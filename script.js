@@ -5,9 +5,7 @@ const EN = {
   cta_work:"See the projects", cta_mail:"Send an email",
   status:"Open to internships and part-time roles", photo_alt:"Portrait of Berkay Toluç", route_aria:"Education and career path",
   r1:"Okan University", r1s:"Information Systems and Technologies",
-  r2:"GDSC certificates", r2s:"Web programming, AI and machine learning",
-  r3:"Clean Code certificate", r3s:"GDSC, Clean Code Techniques",
-  r4:"Projects and internship", r4s:"4 projects since February; Asis Elektronik in June–July",
+  r4:"Projects and internship", r4s:"Internship at Asis Elektronik ve Bilişim Sistemleri<br>4 projects since February 2026",
   r5:"Graduation", r5s:"Next stop: your team",
   h_projects:"Projects", projects_intro:"All four are end to end: design, database, API, interface and deployment.",
   l_live:"Open live site", l_demo:"Open demo", w1:"February – April 2026", w2:"October – November 2026", w3:"April – May 2026", w4:"Since September 2026", l_code:"Source code",
@@ -54,3 +52,71 @@ btn.addEventListener("click", () => setLang(document.documentElement.lang === "e
 let saved = null; try { saved = localStorage.getItem("lang"); } catch(e){}
 if (saved === "en") setLang("en");
 document.getElementById("yil").textContent = new Date().getFullYear();
+
+// ambient background code: typed once when it scrolls into view
+(() => {
+  const SNIP = {
+    cs:`[HttpGet("{id}")]
+public async Task<IActionResult> Get(int id)
+{
+    var trip = await _db.QueryFirstAsync<Trip>(
+        "SELECT * FROM Trips WHERE Id = @id",
+        new { id });
+    return Ok(trip);
+}`,
+    py:`@app.get("/rates")
+async def rates():
+    data = await fetch_all(
+        ["binance", "truncgil", "cnbc"])
+    cache.write(data)
+    return {"ok": True, "n": len(data)}`,
+    sql:`SELECT p.user_id,
+       SUM(a.amount * r.rate) AS total
+FROM portfolio p
+JOIN assets a ON a.portfolio_id = p.id
+JOIN rates  r ON r.symbol = a.symbol
+GROUP BY p.user_id;`,
+    ts:`export async function plan(from: Stop, to: Stop) {
+  const graph = await loadGraph();
+  const routes = raptor(graph, from, to);
+  return routes.sort(byDuration).slice(0, 3);
+}`
+  };
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    io.unobserve(e.target);
+    const el = e.target, txt = SNIP[el.dataset.lang]; let i = 0;
+    if (reduce) { el.textContent = txt; return; }
+    (function tick(){ el.textContent = txt.slice(0, ++i); if (i < txt.length) setTimeout(tick, 38 + Math.random()*55); })();
+  }), { threshold: 0.2 });
+  document.querySelectorAll(".bgc").forEach(p => io.observe(p));
+})();
+
+// theme toggle
+document.getElementById("theme").addEventListener("click", () => {
+  const next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = next;
+  try { localStorage.setItem("theme", next); } catch(e){}
+});
+
+// pointer light in the hero (fine pointers only)
+(() => {
+  if (!matchMedia("(hover:hover) and (pointer:fine)").matches || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  const hero = document.querySelector(".hero"), route = document.querySelector(".route"), scene = document.querySelector(".scene");
+  let raf = 0, ev = null;
+  const apply = () => {
+    raf = 0; const hr = hero.getBoundingClientRect();
+    hero.style.setProperty("--mx", (ev.clientX - hr.left) + "px");
+    hero.style.setProperty("--my", (ev.clientY - hr.top) + "px");
+    hero.style.setProperty("--ho", 1);
+    const rr = route.getBoundingClientRect();
+    route.style.setProperty("--rx", Math.max(0, Math.min(rr.width, ev.clientX - rr.left)) + "px");
+    const sr = scene.getBoundingClientRect();
+    const dx = (ev.clientX - (sr.left + sr.width/2)) / sr.width, dy = (ev.clientY - (sr.top + sr.height/2)) / sr.height;
+    scene.style.setProperty("--dx", Math.max(-1, Math.min(1, dx)) * 16);
+    scene.style.setProperty("--dy", Math.max(-1, Math.min(1, dy)) * 10);
+  };
+  hero.addEventListener("pointermove", e => { ev = e; if (!raf) raf = requestAnimationFrame(apply); });
+  hero.addEventListener("pointerleave", () => { hero.style.setProperty("--ho", 0); scene.style.setProperty("--dx", 0); scene.style.setProperty("--dy", 0); });
+})();
