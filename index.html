@@ -58,19 +58,30 @@
     <li class="next"><span class="yr">2027</span><span class="dot"></span><b data-i18n="r5">Mezuniyet</b><small data-i18n="r5s">Sıradaki durak: ekibiniz</small></li>
   </ol>
   <div class="scene-wrap">
-<svg class="scene" viewBox="0 0 640 400" role="img" aria-labelledby="sc-t" xmlns="http://www.w3.org/2000/svg">
-<title id="sc-t">Berkay arkadan görünüyor: iki monitörün karşısında oturmuş, birinde yapay zekaya araştırma yaptırıyor, diğerinde kod yazıyor</title>
+<svg class="scene" viewBox="0 0 640 384" role="img" aria-labelledby="sc-t" xmlns="http://www.w3.org/2000/svg">
+<title id="sc-t">Berkay arkadan görünüyor: kavisli geniş bir monitörün karşısında oturmuş, ekranın bir yanında yapay zekaya araştırma yaptırıyor, diğer yanında kod yazıyor</title>
+<defs>
+<clipPath id="scr"><path d="M50 31Q320 11 590 31L590 175Q320 155 50 175Z"/></clipPath>
+<linearGradient id="rgb" gradientUnits="userSpaceOnUse" x1="244" y1="0" x2="396" y2="0"><stop offset="0" stop-color="#ff3b5c"/><stop offset=".25" stop-color="#ffb020"/><stop offset=".5" stop-color="#2ee59d"/><stop offset=".75" stop-color="#2f8cff"/><stop offset="1" stop-color="#b45cff"/></linearGradient>
+<linearGradient id="wall" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2A5CB0"/><stop offset=".55" stop-color="#16346A"/><stop offset="1" stop-color="#0D1D3F"/></linearGradient>
+<radialGradient id="aur" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#6FB1FF" stop-opacity=".55"/><stop offset="1" stop-color="#6FB1FF" stop-opacity="0"/></radialGradient>
+</defs>
 <g stroke-linejoin="round" stroke-linecap="round">
-<circle class="bd" cx="320" cy="176" r="168" fill="#E2E7EE"/>
-<ellipse class="fl" cx="320" cy="390" rx="290" ry="6" fill="#C9D0DB"/>
+<circle class="bd" cx="320" cy="176" r="170" fill="#E2E7EE"/>
+<ellipse class="fl" cx="320" cy="372" rx="290" ry="6" fill="#C9D0DB"/>
 <!-- desk -->
-<rect x="44" y="226" width="10" height="158" fill="currentColor"/><rect x="586" y="226" width="10" height="158" fill="currentColor"/>
-<rect x="20" y="208" width="600" height="18" rx="9" fill="currentColor"/>
-<g transform="translate(50,-32)">
-<rect x="112" y="210" width="16" height="24" fill="currentColor"/><rect x="88" y="230" width="64" height="10" rx="5" fill="currentColor"/>
-<rect x="20" y="60" width="200" height="152" rx="10" fill="currentColor"/>
+<rect x="44" y="228" width="10" height="140" fill="currentColor"/><rect x="586" y="228" width="10" height="140" fill="currentColor"/>
+<rect x="20" y="210" width="600" height="18" rx="9" fill="currentColor"/>
+<!-- curved ultrawide monitor -->
+<rect x="312" y="168" width="16" height="40" fill="currentColor"/><rect x="280" y="202" width="80" height="10" rx="5" fill="currentColor"/>
+<path d="M38 24Q320 2 602 24L602 186Q320 164 38 186Z" fill="currentColor" stroke="currentColor" stroke-width="6"/>
+<path d="M50 31Q320 11 590 31L590 175Q320 155 50 175Z" fill="url(#wall)"/>
+<g clip-path="url(#scr)"><ellipse cx="170" cy="60" rx="150" ry="60" fill="url(#aur)"/><ellipse cx="480" cy="140" rx="150" ry="50" fill="url(#aur)" opacity=".7"/></g>
+<g transform="translate(43.68,-29.92) scale(.94)">
+
+
 <rect x="28" y="68" width="184" height="136" rx="4" fill="#FBFCFD"/>
-<g class="spark"><path d="M42 74v12M36 80h12M38 76l8 8M46 76l-8 8" stroke="#E89B00" stroke-width="2"/></g>
+<image href="assets/claude-mark.png" x="35" y="72" width="15" height="15"/>
 <text x="56" y="84" font-size="9" font-weight="700" fill="#0F1E33">Claude</text>
 <line x1="28" y1="92" x2="212" y2="92" stroke="#E3E8F0"/>
 <rect x="62" y="98" width="142" height="17" rx="8.5" fill="#E8EDF4"/>
@@ -83,37 +94,39 @@
 <g class="ln" style="--i:4" font-size="6.8" fill="#0F1E33"><rect x="36" y="178" width="46" height="11" rx="5.5" fill="#E8EDF4"/><text x="42" y="186">arxiv.org</text><rect x="86" y="178" width="52" height="11" rx="5.5" fill="#E8EDF4"/><text x="92" y="186">ibb.gov.tr</text><rect x="142" y="178" width="40" height="11" rx="5.5" fill="#E8EDF4"/><text x="148" y="186">gtfs.org</text></g>
 <rect x="36" y="192" width="168" height="8" rx="4" fill="#fff" stroke="#CBD3DF"/>
 </g>
-<g transform="translate(138,-32)">
-<rect x="324" y="210" width="16" height="24" fill="currentColor"/><rect x="300" y="230" width="64" height="10" rx="5" fill="currentColor"/>
-<rect x="232" y="60" width="200" height="152" rx="10" fill="currentColor"/>
+<g transform="translate(171.4,-29.92) scale(.94)">
+
+
 <rect x="240" y="68" width="184" height="136" rx="4" fill="#14243D"/>
 <rect x="240" y="68" width="184" height="14" fill="#0A1526"/>
 <circle cx="248" cy="75" r="2.4" fill="#3178C6"/><text x="255" y="78" font-size="7" fill="#9FB0CC">reservation.controller.ts</text>
 <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-weight="500"><g class="ln" style="--i:0"><text x="248" y="100" fill="#3F5273" font-size="7">1</text><text x="262" y="100" font-size="8.2"><tspan fill="#C792EA">@Get</tspan><tspan fill="#D6DEEB">(</tspan><tspan fill="#5FD3A5">':id'</tspan><tspan fill="#D6DEEB">)</tspan></text></g><g class="ln" style="--i:1"><text x="248" y="112" fill="#3F5273" font-size="7">2</text><text x="262" y="112" font-size="8.2"><tspan fill="#7FB2FF">async </tspan><tspan fill="#FFC66B">findOne</tspan><tspan fill="#D6DEEB">(id) {</tspan></text></g><g class="ln" style="--i:2"><text x="248" y="124" fill="#3F5273" font-size="7">3</text><text x="272" y="124" font-size="8.2"><tspan fill="#7FB2FF">const </tspan><tspan fill="#D6DEEB">res = </tspan><tspan fill="#7FB2FF">await this</tspan></text></g><g class="ln" style="--i:3"><text x="248" y="136" fill="#3F5273" font-size="7">4</text><text x="282" y="136" font-size="8.2"><tspan fill="#D6DEEB">.</tspan><tspan fill="#FFC66B">reservation</tspan><tspan fill="#D6DEEB">.</tspan><tspan fill="#FFC66B">find</tspan><tspan fill="#D6DEEB">(id);</tspan></text></g><g class="ln" style="--i:4"><text x="248" y="148" fill="#3F5273" font-size="7">5</text><text x="272" y="148" font-size="8.2"><tspan fill="#7FB2FF">if </tspan><tspan fill="#D6DEEB">(!res) </tspan><tspan fill="#7FB2FF">throw</tspan></text></g><g class="ln" style="--i:5"><text x="248" y="160" fill="#3F5273" font-size="7">6</text><text x="282" y="160" font-size="8.2"><tspan fill="#7FB2FF">new </tspan><tspan fill="#FFC66B">NotFound</tspan><tspan fill="#D6DEEB">();</tspan></text></g><g class="ln" style="--i:6"><text x="248" y="172" fill="#3F5273" font-size="7">7</text><text x="272" y="172" font-size="8.2"><tspan fill="#7FB2FF">return </tspan><tspan fill="#D6DEEB">res;</tspan></text></g><g class="ln" style="--i:7"><text x="248" y="184" fill="#3F5273" font-size="7">8</text><text x="262" y="184" font-size="8.2"><tspan fill="#D6DEEB">}</tspan></text></g><g class="ln" style="--i:8"><text x="248" y="196" fill="#3F5273" font-size="7">9</text></g><rect class="cur" x="262" y="188" width="4" height="10" fill="#fff"/></g>
 </g>
-<!-- keyboard + mouse on the desk -->
-<rect x="236" y="196" width="168" height="12" rx="4" fill="#B7C0CE" stroke="currentColor" stroke-width="2.5"/>
-<path d="M246 200.2H394M246 204.4H394" stroke="#7F8CA2" stroke-width="2" stroke-dasharray="5 3"/>
-<ellipse cx="432" cy="202" rx="8" ry="6" fill="#B7C0CE" stroke="currentColor" stroke-width="2.5"/>
-<!-- chair (seen from behind) -->
-<rect x="316" y="340" width="8" height="32" fill="currentColor"/><path d="M262 374h116" stroke="currentColor" stroke-width="5"/>
-<circle cx="264" cy="378" r="5" fill="currentColor"/><circle cx="320" cy="378" r="5" fill="currentColor"/><circle cx="376" cy="378" r="5" fill="currentColor"/>
-<rect x="262" y="326" width="116" height="16" rx="8" fill="currentColor"/>
+<!-- RGB keyboard + mouse -->
+<g class="kb"><rect class="glowk" x="240" y="198" width="160" height="14" rx="6" fill="url(#rgb)"/>
+<rect x="236" y="195" width="168" height="15" rx="4" fill="#18202E" stroke="currentColor" stroke-width="2.5"/>
+<g class="keys" fill="url(#rgb)"><rect x="244.0" y="198.2" width="6.6" height="3" rx="1"/><rect x="252.9" y="198.2" width="6.6" height="3" rx="1"/><rect x="261.8" y="198.2" width="6.6" height="3" rx="1"/><rect x="270.7" y="198.2" width="6.6" height="3" rx="1"/><rect x="279.6" y="198.2" width="6.6" height="3" rx="1"/><rect x="288.5" y="198.2" width="6.6" height="3" rx="1"/><rect x="297.4" y="198.2" width="6.6" height="3" rx="1"/><rect x="306.3" y="198.2" width="6.6" height="3" rx="1"/><rect x="315.2" y="198.2" width="6.6" height="3" rx="1"/><rect x="324.1" y="198.2" width="6.6" height="3" rx="1"/><rect x="333.0" y="198.2" width="6.6" height="3" rx="1"/><rect x="341.9" y="198.2" width="6.6" height="3" rx="1"/><rect x="350.8" y="198.2" width="6.6" height="3" rx="1"/><rect x="359.7" y="198.2" width="6.6" height="3" rx="1"/><rect x="368.6" y="198.2" width="6.6" height="3" rx="1"/><rect x="377.5" y="198.2" width="6.6" height="3" rx="1"/><rect x="386.4" y="198.2" width="6.6" height="3" rx="1"/><rect x="244.0" y="203.0" width="6.6" height="3" rx="1"/><rect x="252.9" y="203.0" width="6.6" height="3" rx="1"/><rect x="261.8" y="203.0" width="6.6" height="3" rx="1"/><rect x="270.7" y="203.0" width="6.6" height="3" rx="1"/><rect x="279.6" y="203.0" width="6.6" height="3" rx="1"/><rect x="288.5" y="203.0" width="6.6" height="3" rx="1"/><rect x="297.4" y="203.0" width="6.6" height="3" rx="1"/><rect x="306.3" y="203.0" width="6.6" height="3" rx="1"/><rect x="315.2" y="203.0" width="6.6" height="3" rx="1"/><rect x="324.1" y="203.0" width="6.6" height="3" rx="1"/><rect x="333.0" y="203.0" width="6.6" height="3" rx="1"/><rect x="341.9" y="203.0" width="6.6" height="3" rx="1"/><rect x="350.8" y="203.0" width="6.6" height="3" rx="1"/><rect x="359.7" y="203.0" width="6.6" height="3" rx="1"/><rect x="368.6" y="203.0" width="6.6" height="3" rx="1"/><rect x="377.5" y="203.0" width="6.6" height="3" rx="1"/><rect x="386.4" y="203.0" width="6.6" height="3" rx="1"/><rect x="244.0" y="207.4" width="6.6" height="3" rx="1"/><rect x="252.9" y="207.4" width="6.6" height="3" rx="1"/><rect x="261.8" y="207.4" width="6.6" height="3" rx="1"/><rect x="270.7" y="207.4" width="6.6" height="3" rx="1"/><rect x="279.6" y="207.4" width="6.6" height="3" rx="1"/><rect x="288.5" y="207.4" width="6.6" height="3" rx="1"/><rect x="297.4" y="207.4" width="6.6" height="3" rx="1"/><rect x="306.3" y="207.4" width="6.6" height="3" rx="1"/><rect x="315.2" y="207.4" width="6.6" height="3" rx="1"/><rect x="324.1" y="207.4" width="6.6" height="3" rx="1"/><rect x="333.0" y="207.4" width="6.6" height="3" rx="1"/><rect x="341.9" y="207.4" width="6.6" height="3" rx="1"/><rect x="350.8" y="207.4" width="6.6" height="3" rx="1"/><rect x="359.7" y="207.4" width="6.6" height="3" rx="1"/><rect x="368.6" y="207.4" width="6.6" height="3" rx="1"/><rect x="377.5" y="207.4" width="6.6" height="3" rx="1"/><rect x="386.4" y="207.4" width="6.6" height="3" rx="1"/></g></g>
+<ellipse cx="432" cy="203" rx="8" ry="6" fill="#18202E" stroke="currentColor" stroke-width="2.5"/><path d="M426 201h12" stroke="url(#rgb)" stroke-width="1.6"/>
+<!-- chair, raised -->
+<rect x="316" y="320" width="8" height="28" fill="currentColor"/><path d="M262 350h116" stroke="currentColor" stroke-width="5"/>
+<circle cx="264" cy="355" r="5" fill="currentColor"/><circle cx="320" cy="355" r="5" fill="currentColor"/><circle cx="376" cy="355" r="5" fill="currentColor"/>
+<rect x="262" y="304" width="116" height="16" rx="8" fill="currentColor"/>
 <!-- character, back view -->
 <g class="body">
-<path d="M268 330Q262 262 280 232Q320 212 360 232Q378 262 372 330Z" fill="#fff" stroke="currentColor" stroke-width="3"/>
-<path d="M320 236V262" stroke="#C9D0DB" stroke-width="2.5"/>
-<g class="head">
-<rect x="306" y="188" width="28" height="34" rx="9" fill="#D9A07C" stroke="currentColor" stroke-width="3"/>
+<path d="M268 308Q262 252 280 222Q320 204 360 222Q378 252 372 308Z" fill="#fff" stroke="currentColor" stroke-width="3"/>
+<path d="M320 230V252" stroke="#C9D0DB" stroke-width="2.5"/>
+<g transform="translate(0,-10)"><g class="head">
+<path d="M291 178Q291 210 320 219Q349 210 349 178Z" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/>
+<path d="M294 192Q301 211 320 215Q339 211 346 192Q338 205 320 207Q302 205 294 192Z" fill="#8C6A57" opacity=".4"/>
+<rect x="308" y="184" width="24" height="44" rx="9" fill="#D9A07C" stroke="currentColor" stroke-width="3"/>
 <circle cx="289" cy="176" r="7" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/><circle cx="351" cy="176" r="7" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/>
-<path d="M292 186Q294 200 306 204M348 186Q346 200 334 204" fill="none" stroke="#3B2D26" stroke-width="5"/>
 <path d="M289 174Q287 134 320 130Q353 134 351 174Q350 192 320 196Q290 192 289 174Z" fill="#1A1411" stroke="currentColor" stroke-width="3"/>
 <path d="M300 150Q318 140 340 152M298 166Q320 158 342 168" fill="none" stroke="#33261F" stroke-width="3"/>
-</g>
-<path d="M306 224Q320 234 334 224" fill="none" stroke="currentColor" stroke-width="3"/>
-<rect x="278" y="262" width="84" height="70" rx="20" fill="#D93A2E" stroke="currentColor" stroke-width="3"/>
-<g class="arm l"><path d="M284 240L254 264L276 207" fill="none" stroke="currentColor" stroke-width="19"/><path d="M284 240L254 264L276 207" fill="none" stroke="#fff" stroke-width="13"/><circle cx="277" cy="204" r="7" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/></g>
-<g class="arm r"><path d="M356 240L386 264L364 207" fill="none" stroke="currentColor" stroke-width="19"/><path d="M356 240L386 264L364 207" fill="none" stroke="#fff" stroke-width="13"/><circle cx="363" cy="204" r="7" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/></g>
+</g></g>
+<path d="M306 217Q320 227 334 217" fill="none" stroke="currentColor" stroke-width="3"/>
+<rect x="278" y="252" width="84" height="58" rx="20" fill="#D93A2E" stroke="currentColor" stroke-width="3"/>
+<g class="arm l"><path d="M284 232L254 256L276 205" fill="none" stroke="currentColor" stroke-width="19"/><path d="M284 232L254 256L276 205" fill="none" stroke="#fff" stroke-width="13"/><circle cx="277" cy="204" r="7" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/></g>
+<g class="arm r"><path d="M356 232L386 256L364 205" fill="none" stroke="currentColor" stroke-width="19"/><path d="M356 232L386 256L364 205" fill="none" stroke="#fff" stroke-width="13"/><circle cx="363" cy="204" r="7" fill="#E3AE8A" stroke="currentColor" stroke-width="3"/></g>
 </g>
 </g>
 </svg>
