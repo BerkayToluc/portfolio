@@ -199,6 +199,13 @@ window.PROJECTS = [
         { tr: "Yayın: ön yüz Vercel'de, arka uç Google Cloud Run'da; veritabanı Neon'da.", en: "Deployment: the front end on Vercel, the backend on Google Cloud Run, and the database on Neon." }
       ]}
     ],
-    images: []
+    images: [
+      { src: "assets/shots/st-rota.webp", alt: { tr: "SmartTransit rota sonuçları, açık tema", en: "SmartTransit route results, light theme" }, cap: { tr: "Rota planı: kalkış/varış, zamanlama ve tercihler, ulaşım türü seçimi, süre şeritli sonuçlar (açık tema)", en: "Route planner: origin/destination, timing and preferences, transport mode filter and results with a time strip (light theme)" } },
+      { src: "assets/shots/st-secenekler.webp", alt: { tr: "Aktarma tercihleriyle rota seçenekleri, koyu tema", en: "Route options with transfer preference, dark theme" }, cap: { tr: "Seçenekler: \"az aktarma\" tercihi, vapur ve otobüs birleşimi, süre şeritleri (koyu tema)", en: "Options: the \"fewest transfers\" preference, ferry plus bus combinations, time strips (dark theme)" } },
+      { src: "assets/shots/st-adimlar.webp", alt: { tr: "Adım adım yol tarifi", en: "Step-by-step directions" }, cap: { tr: "Adım adım tarif: yürüme, bekleme, duraklar ve aktarmalar", en: "Step-by-step directions: walking, waiting, stops and transfers" } },
+      { src: "assets/shots/st-canli-liste.webp", alt: { tr: "Canlı otobüsler listesi", en: "Live buses list" }, cap: { tr: "Canlı otobüsler: binilecek hatların durağa kalan süresi (yerelde çalışan katman)", en: "Live buses: minutes until the lines you board reach the stop (the layer that runs locally)" } },
+      { src: "assets/shots/st-canli-harita.webp", alt: { tr: "Haritada canlı otobüs konumları", en: "Live bus positions on the map" }, cap: { tr: "Haritada canlı otobüs konumları ve durağa kalan süre (yerelde çalışan katman)", en: "Live bus positions on the map and time to the stop (the layer that runs locally)" } },
+      { src: "assets/shots/st-durak.webp", alt: { tr: "Duraktan geçen hatlar ve yaklaşan araçlar", en: "Lines through a stop and approaching vehicles" }, cap: { tr: "Durak görünümü: duraktan geçen hatlar, yaklaşan araçlar ve kalan süreler (yerelde çalışan katman)", en: "Stop view: lines through the stop, approaching vehicles and minutes remaining (the layer that runs locally)" } }
+    ]
   }
 ];
