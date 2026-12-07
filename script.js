@@ -8,7 +8,7 @@ const EN = {
   r4:"Projects and internship", r4s:"Internship at Asis Elektronik ve Bilişim Sistemleri<br>5 projects since February 2026",
   r5:"Graduation", r5s:"Next stop: your team",
   h_projects:"Projects", projects_intro:"All are end to end: design, database, API and interface. Hover for a summary, click for details.",
-  l_live:"Open live site", l_demo:"Open demo", w1:"February – April 2026", w2:"October – November 2026", w3:"April – May 2026", w4:"Since September 2026", l_code:"Source code",
+  l_live:"Open live site", l_demo:"Open demo", w1:"February – April 2026", w2:"October – November 2026", w3:"April – May 2026", w4:"September – December 2026", l_code:"Source code",
   p1_what:"A finance platform that tracks currencies, gold and crypto in real time and values a portfolio at current rates.",
   p1_a:"Users can calculate their portfolio value live against current rates. Data comes from Binance, Truncgil and CNBC, and a cache shared across server workers prevents data conflicts.",
   p1_b:"I wrote the backend and data collection with Python, Flask, BeautifulSoup and Requests. User sign-up and portfolio management run on Supabase (PostgreSQL). The interface uses HTML5, CSS3, Bootstrap and Chart.js, deployed on Render.",
