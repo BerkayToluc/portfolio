@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berkay Toluç — Full-Stack Developer</title>
+<meta name="description" content="Berkay Toluç: C# (ASP.NET Core), Python ve React/Next.js ile uçtan uca web uygulamaları geliştiren Full-Stack Developer. İstanbul Okan Üniversitesi, Bilişim Sistemleri ve Teknolojileri.">
+<meta property="og:title" content="Berkay Toluç — Full-Stack Developer">
+<meta property="og:description" content="Uçtan uca web uygulamaları: ASP.NET Core, Python, React/Next.js, PostgreSQL.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%230F1E33'/><text x='16' y='22' font-size='17' font-weight='800' text-anchor='middle' fill='white' font-family='Arial'>B</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projeler" data-i18n="skip">İçeriğe geç</a>
+
+<header class="top">
+  <a class="brand" href="#" aria-label="Berkay Toluç"><span class="bullet">B</span><span>Berkay Toluç</span></a>
+  <nav aria-label="Ana menü">
+    <a href="#projeler" data-i18n="nav_projects">Projeler</a>
+    <a href="#deneyim" data-i18n="nav_exp">Deneyim</a>
+    <a href="#yetenekler" data-i18n="nav_skills">Yetenekler</a>
+    <a href="#iletisim" data-i18n="nav_contact">İletişim</a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="Switch language / Dili değiştir">EN</button>
+</header>
+
+<main>
+<!-- HERO -->
+<section class="hero" aria-labelledby="ad">
+  <div class="hero-grid">
+    <div class="hero-text">
+      <p class="role" data-i18n="role">Full-Stack Developer · İstanbul</p>
+      <h1 id="ad">Berkay<br>Toluç</h1>
+      <p class="lede" data-i18n="lede">Veritabanından arayüze kadar tüm hattı kuruyorum. C# (ASP.NET Core), Python ve React/Next.js ile gerçek müşteriler için canlıda çalışan uygulamalar yazdım.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#projeler" data-i18n="cta_work">Projelere bak</a>
+        <a class="btn" href="mailto:tolucberkay@gmail.com" data-i18n="cta_mail">E-posta gönder</a>
+      </div>
+    </div>
+    <figure class="portrait">
+      <img src="assets/berkay.jpg" width="266" height="355" alt="Berkay Toluç'un portresi" data-i18n-alt="photo_alt">
+      <figcaption><span class="bullet sm">B</span><span data-i18n="status">Staj ve yarı zamanlı fırsatlara açık</span></figcaption>
+    </figure>
+  </div>
+
+  <!-- Route: the path so far -->
+  <ol class="route" aria-label="Eğitim ve kariyer yolculuğu" data-i18n-aria="route_aria">
+    <li><span class="yr">2023</span><span class="dot"></span><b data-i18n="r1">Okan Üniversitesi</b><small data-i18n="r1s">Bilişim Sistemleri ve Teknolojileri</small></li>
+    <li><span class="yr">2024</span><span class="dot"></span><b data-i18n="r2">GDSC sertifikaları</b><small data-i18n="r2s">Web programlama, yapay zeka ve makine öğrenmesi</small></li>
+    <li><span class="yr">2025</span><span class="dot"></span><b data-i18n="r3">Clean Code sertifikası</b><small data-i18n="r3s">GDSC, Clean Code Techniques</small></li>
+    <li><span class="yr">2026</span><span class="dot"></span><b data-i18n="r4">Projeler ve staj</b><small data-i18n="r4s">Şubat'tan beri 4 proje; Haziran–Temmuz'da Asis Elektronik</small></li>
+    <li class="next"><span class="yr">2027</span><span class="dot"></span><b data-i18n="r5">Mezuniyet</b><small data-i18n="r5s">Sıradaki durak: ekibiniz</small></li>
+  </ol>
+</section>
+
+<!-- PROJECTS -->
+<section id="projeler" class="sec" aria-labelledby="h-projeler">
+  <h2 id="h-projeler" data-i18n="h_projects">Projeler</h2>
+  <p class="sec-intro" data-i18n="projects_intro">Dördü de uçtan uca: tasarım, veritabanı, API, arayüz ve yayın.</p>
+
+  <div class="lines">
+    <article class="proj" style="--c:var(--green)">
+      <div class="badge" aria-hidden="true">M</div>
+      <div class="body">
+        <h3>MBT Finans Terminali</h3>
+        <p class="when" data-i18n="w1">Şubat – Nisan 2026</p>
+        <p class="what" data-i18n="p1_what">Döviz, altın ve kripto varlıklarını anlık izleyen, portföy değerini güncel kurlarla hesaplayan finans platformu.</p>
+        <ul>
+          <li data-i18n="p1_a">Kullanıcılar portföy değerlerini güncel kurlar üzerinden gerçek zamanlı hesaplayabiliyor. Veriler Binance, Truncgil ve CNBC kaynaklarından geliyor; sunucu işlemleri arasında paylaşılan bir önbellek veri çakışmasını önlüyor.</li>
+          <li data-i18n="p1_b">Veri çekme ve backend tarafını Python, Flask, BeautifulSoup ve Requests ile yazdım. Kullanıcı kaydı ve portföy yönetimi Supabase (PostgreSQL) üzerinde. Arayüz HTML5, CSS3, Bootstrap ve Chart.js; yayın Render üzerinde.</li>
+        </ul>
+        <ul class="chips" aria-label="Teknolojiler"><li>Python</li><li>Flask</li><li>Supabase</li><li>PostgreSQL</li><li>Chart.js</li><li>Bootstrap</li><li>Render</li></ul>
+        <p class="links"><a href="https://berkay-exchange-app.onrender.com" target="_blank" rel="noopener" data-i18n="l_live">Canlı siteyi aç</a><a href="https://github.com/BerkayToluc/doviz-projem" target="_blank" rel="noopener" data-i18n="l_code">Kaynak kod</a></p>
+      </div>
+    </article>
+
+    <article class="proj" style="--c:var(--amber)">
+      <div class="badge" aria-hidden="true">N</div>
+      <div class="body">
+        <h3>Novera Mobility</h3>
+        <p class="when" data-i18n="w2">Ekim – Kasım 2026</p>
+        <p class="what" data-i18n="p2_what">Kurgusal bir araç kiralama şirketi için iki kişilik ekiple, öğrenme projesi olarak kurduğumuz Türkçe ve İngilizce web sitesi ve rezervasyon sistemi.</p>
+        <ul>
+          <li data-i18n="p2_a">Arka yüzü ben, ön yüzü ekip arkadaşım yazdı. Müsaitlik araması, çakışma kontrollü rezervasyon, kampanya kodu, sadakat puanı, çoklu para birimi ve kurumsal teklif talepleri var.</li>
+          <li data-i18n="p2_b">NestJS, TypeScript, Prisma ve PostgreSQL ile yazdım. REST API'leri Swagger ile belgeledim; e-posta ve Google ile kimlik doğrulamayı kurdum. Jest ile test ettim, GitHub Actions CI ve PR tabanlı ekip akışında çalıştım.</li>
+        </ul>
+        <ul class="chips" aria-label="Teknolojiler"><li>NestJS</li><li>TypeScript</li><li>Prisma</li><li>PostgreSQL</li><li>Swagger</li><li>Jest</li><li>GitHub Actions</li></ul>
+        <p class="links"><a href="https://novera-mobility.vercel.app" target="_blank" rel="noopener" data-i18n="l_live">Canlı siteyi aç</a><a href="https://github.com/BerkayToluc/Novera-Mobility" target="_blank" rel="noopener" data-i18n="l_code">Kaynak kod</a></p>
+      </div>
+    </article>
+
+    <article class="proj" style="--c:var(--blue)">
+      <div class="badge" aria-hidden="true">P</div>
+      <div class="body">
+        <h3 data-i18n="p3_title">Psikolog web platformu ve yönetim paneli</h3>
+        <p class="when" data-i18n="w3">Nisan – Mayıs 2026</p>
+        <p class="what" data-i18n="p3_what">ABD'de hizmet veren bir klinik psikolog için online formlar, klinik ölçekler ve randevu modülü olan kurumsal site.</p>
+        <ul>
+          <li data-i18n="p3_a">Randevu modülü saat dilimine uyumlu. Yönetim panelinden güncellenebilen TR/EN site; baştan sona ben geliştirdim.</li>
+          <li data-i18n="p3_b">Next.js, TypeScript, Tailwind CSS, next-intl ve Supabase (PostgreSQL, Auth) kullandım. Calendly API'yi entegre ettim, Vercel CI/CD ile yayına aldım.</li>
+        </ul>
+        <ul class="chips" aria-label="Teknolojiler"><li>Next.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Supabase</li><li>next-intl</li><li>Calendly API</li><li>Vercel</li></ul>
+        <p class="links"><a href="https://psikologgokcesakli.com" target="_blank" rel="noopener" data-i18n="l_live">Canlı siteyi aç</a><a href="https://github.com/BerkayToluc/klinik-admin-panel" target="_blank" rel="noopener" data-i18n="l_code">Kaynak kod</a></p>
+      </div>
+    </article>
+
+    <article class="proj" style="--c:var(--red)">
+      <div class="badge" aria-hidden="true">S</div>
+      <div class="body">
+        <h3>SmartTransit</h3>
+        <p class="when" data-i18n="w4">Eylül 2026'den beri</p>
+        <p class="what" data-i18n="p4_what">İstanbul'da metro, tramvay, Marmaray, vapur, metrobüs ve otobüsü tek aramada birleştiren aktarmalı rota planlayıcı.</p>
+        <ul>
+          <li data-i18n="p4_a">Kendi yazdığım RAPTOR tabanlı rota motoru resmî tarife verisi üzerinde çalışıyor. Seçenekler süreyle orantılı renkli şeritlerle gösteriliyor; İETT canlı otobüs konumu katmanı yerelde çalışıyor.</li>
+          <li data-i18n="p4_b">Backend FastAPI, SQLAlchemy ve PostgreSQL ile; GTFS verisini işleyen ETL hattını da ben yazdım. Arayüz Next.js, React ve Google Maps ile, TR/EN ve açık/koyu tema destekli. 497 backend testi ve GitHub Actions CI var.</li>
+        </ul>
+        <ul class="chips" aria-label="Teknolojiler"><li>FastAPI</li><li>RAPTOR</li><li>SQLAlchemy</li><li>PostgreSQL</li><li>GTFS ETL</li><li>Next.js</li><li>Google Maps API</li><li>pytest</li></ul>
+        <p class="links"><a href="https://smart-transit-alpha.vercel.app" target="_blank" rel="noopener" data-i18n="l_demo">Demoyu aç</a><a href="https://github.com/BerkayToluc/smart-transit" target="_blank" rel="noopener" data-i18n="l_code">Kaynak kod</a></p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="deneyim" class="sec" aria-labelledby="h-exp">
+  <h2 id="h-exp" data-i18n="h_exp">Deneyim</h2>
+  <div class="exp">
+    <div class="exp-head">
+      <h3>Asis Elektronik ve Bilişim Sistemleri</h3>
+      <p><b data-i18n="exp_role">Full-Stack Geliştirici Stajyeri</b> <span class="muted" data-i18n="exp_date">Haziran 2026 – Temmuz 2026</span></p>
+    </div>
+    <ul>
+      <li data-i18n="exp_a">Veritabanı Sistemleri biriminde, toplu taşımaya biniş ve hasılat verilerini izleyen EÜTS Yönetim Paneli'ni full-stack olarak geliştirdim.</li>
+      <li data-i18n="exp_b">ASP.NET Core Web API, Dapper ve MS SQL Server ile REST API'ler yazdım; JWT ile yönetici girişi kurdum.</li>
+      <li data-i18n="exp_c">React ve Recharts ile dashboard, jsPDF ve SheetJS ile PDF/Excel raporlama modülü geliştirdim.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="yetenekler" class="sec" aria-labelledby="h-skills">
+  <h2 id="h-skills" data-i18n="h_skills">Teknik yetkinlikler</h2>
+  <div class="skills">
+    <div><h3 data-i18n="s_lang">Diller</h3><p>C#, Python, TypeScript, JavaScript, Java, SQL</p></div>
+    <div><h3>Backend</h3><p>ASP.NET Core, FastAPI, Flask, NestJS, REST API, JWT, Dapper</p></div>
+    <div><h3>Frontend</h3><p>React, Next.js, Tailwind CSS, HTML5, CSS3</p></div>
+    <div><h3 data-i18n="s_db">Veritabanı</h3><p>MS SQL Server, PostgreSQL, Supabase, Prisma</p></div>
+  </div>
+
+  <div class="edu">
+    <div>
+      <h3 data-i18n="h_edu">Eğitim</h3>
+      <p><b data-i18n="edu_school">İstanbul Okan Üniversitesi</b><br><span data-i18n="edu_dept">Bilişim Sistemleri ve Teknolojileri, 4. sınıf</span><br><span class="muted" data-i18n="edu_meta">2023 – 2027, GANO 3.24</span></p>
+    </div>
+    <div>
+      <h3 data-i18n="h_cert">Sertifikalar</h3>
+      <ul class="plain">
+        <li>Clean Code Techniques <span class="muted">GDSC, 2025</span></li>
+        <li>Essentials of Web Programming <span class="muted">GDSC, 2024</span></li>
+        <li>AI and Machine Learning <span class="muted">GDSC, 2024</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3 data-i18n="h_lang">Dil</h3>
+      <p><span data-i18n="lang_en">İngilizce</span> <span class="muted">B1</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="iletisim" class="end" aria-labelledby="h-contact">
+  <p class="end-kicker" data-i18n="end_kicker">Sıradaki durak</p>
+  <h2 id="h-contact" data-i18n="end_h">Birlikte çalışalım.</h2>
+  <p class="end-text" data-i18n="end_text">Gönüllü staj fırsatı arıyorum; mezuniyet sonrası tam zamanlı çalışmaya da açığım. Yazın, konuşalım.</p>
+  <a class="mail" href="mailto:tolucberkay@gmail.com">tolucberkay@gmail.com</a>
+  <p class="social">
+    <a href="https://www.linkedin.com/in/berkay-toluç-20b8442b2" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://github.com/BerkayToluc" target="_blank" rel="noopener">GitHub</a>
+  </p>
+</section>
+</main>
+
+<footer class="foot"><span>© <span id="yil">2026</span> Berkay Toluç</span></footer>
+<script src="script.js"></script>
+</body>
+</html>
