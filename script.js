@@ -24,7 +24,13 @@ const EN = {
   p4_b:"Backend with FastAPI, SQLAlchemy and PostgreSQL, plus the ETL pipeline that processes GTFS data. The interface uses Next.js, React and Google Maps, with TR/EN and light/dark themes. It has 497 backend tests and GitHub Actions CI.",
   h_exp:"Experience",
   h_skills:"Technical skills",
+  h_edu:"Education &amp; certificates", ed_sub:"My degree, my certificates and my language level.",
+  ed_lbl:"EDUCATION · 4TH YEAR", ed_uni:"Istanbul Okan University", ed_dept:"Information Systems and Technologies",
+  ed_yr:"YR", ed_gpa:"GPA", ed_cert:"CERTIFICATES", ed_lang:"ENGLISH",
   end_kicker:"Next stop", end_h:"Let's work together.",
+  end_btn:"Send email", bk_brand:"BERKAY CARD", bk_st:"Available for internships", bk_open:"OPEN TO", bk_a1:"Volunteer internship", bk_a1t:"now",
+  bk_a2:"Full-time", bk_a2t:"after graduation", bk_tech:"TECHNOLOGIES", bk_lang:"LANGUAGES", bk_langv:"Turkish · English (A2)", bk_loc:"LOCATION",
+  bk_sign:"Write to me, let's talk.", bk_hint:"Flip the card",
   end_text:"I'm looking for a volunteer internship, and I'm open to full-time work after graduation. Write to me and let's talk."
 };
 
