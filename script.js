@@ -28,8 +28,8 @@ const EN = {
   ed_lbl:"EDUCATION · 4TH YEAR", ed_uni:"Istanbul Okan University", ed_dept:"Information Systems and Technologies",
   ed_yr:"YR", ed_gpa:"GPA", ed_cert:"CERTIFICATES", ed_lang:"ENGLISH",
   end_kicker:"Next stop", end_h:"Let's work together.",
-  end_btn:"Send email", bk_brand:"BERKAY CARD", bk_st:"Available for internships", bk_open:"OPEN TO", bk_a1:"Volunteer internship", bk_a1t:"now",
-  bk_a2:"Full-time", bk_a2t:"after graduation", bk_tech:"TECHNOLOGIES", bk_lang:"LANGUAGES", bk_langv:"Turkish · English (A2)", bk_loc:"LOCATION",
+  end_btn:"Send email", bk_brand:"BERKAY CARD", bk_st:"Available for internships", bk_open:"OPEN TO", bk_back:"BACK", bk_edu:"SCHOOL", bk_eduv:"Istanbul Okan University · 4th year", bk_a1:"Volunteer internship", bk_a1t:"now",
+  bk_a2:"Full-time · after graduation", bk_tech:"WORKS WITH", bk_lang:"LANGUAGES", bk_langv:"Turkish · English (A2)", bk_loc:"LOCATION",
   bk_sign:"Write to me, let's talk.", bk_hint:"Flip the card",
   end_text:"I'm looking for a volunteer internship, and I'm open to full-time work after graduation. Write to me and let's talk."
 };
