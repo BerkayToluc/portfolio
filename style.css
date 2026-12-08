@@ -244,7 +244,7 @@ h3{font-weight:700;line-height:1.2}
 .bk-chip{width:9cqw;height:6.6cqw;border-radius:1.6cqw;background:linear-gradient(135deg,#e8c871,#b8923a)}
 .bk-who{display:flex;gap:4cqw;align-items:center;position:relative;z-index:1}
 .bk-who img{width:16cqw;height:16cqw;border-radius:3cqw;object-fit:cover;object-position:50% 20%;border:2px solid #ffffff55;background:#fff}
-.bk-who b{display:block;font-size:5.4cqw;line-height:1.1;font-weight:900;font-stretch:112%}
+.bk-who b{display:block;font-size:4.1cqw;white-space:nowrap;line-height:1.1;font-weight:900;font-stretch:112%}
 .bk-role{display:block;color:#9fb2d4;font-size:3.1cqw;margin:.8cqw 0 1.8cqw}
 .bk-st{display:inline-flex;align-items:center;gap:1.4cqw;border:1px solid #2BB88A88;background:#2BB88A22;border-radius:999px;padding:.6cqw 2.4cqw .6cqw 1.8cqw;font-size:2.6cqw;font-weight:600}
 .bk-st i{width:1.6cqw;height:1.6cqw;border-radius:50%;background:#2BB88A}
@@ -262,6 +262,9 @@ h3{font-weight:700;line-height:1.2}
 .bk-pill{display:inline-flex;align-items:center;gap:1.8cqw;font-weight:700}.bk-pill i{width:2cqw;height:2cqw;border-radius:50%;background:var(--c);box-shadow:0 0 0 .8cqw color-mix(in srgb,var(--c) 30%,transparent);flex:none}
 .bk-end{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;border-top:1px solid #ffffff1f;padding-top:3.4cqw}
 .bk-end>span{font-size:3.8cqw;font-weight:800}
+.bk-qrcol{display:flex;flex-direction:column;align-items:flex-end;gap:1.8cqw;flex:none}
+.bk-qrl{display:inline-flex;align-items:center;gap:1.4cqw;font-size:2.5cqw;font-weight:700;color:#cfe0ff}
+.bk-qrl svg{width:4.2cqw;height:4.2cqw;padding:.6cqw;border-radius:1cqw;background:#0A66C2;color:#fff;box-sizing:border-box;width:4.6cqw;height:4.6cqw}
 .bk-flip{display:inline-flex;align-items:center;gap:8px;margin:24px 0 0 6px;padding:8px 16px;border-radius:999px;border:2px solid var(--rule);background:var(--card);color:var(--ink);font:600 .9rem inherit;font-family:inherit;cursor:pointer;transition:border-color .2s,color .2s}
 .bk-flip svg{width:18px;height:18px;transition:transform .5s}.bk-flip:hover{border-color:var(--blue);color:var(--blue)}.bk-flip[aria-pressed="true"] svg{transform:rotate(180deg)}
 @media (max-width:900px){.end-grid{grid-template-columns:1fr}.bk-wrap{justify-self:center;max-width:480px;margin-top:12px}.bk-tilt{--rx:4deg;--ry:-6deg;--rz:-1deg}}

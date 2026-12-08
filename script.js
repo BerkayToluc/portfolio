@@ -28,10 +28,10 @@ const EN = {
   ed_lbl:"EDUCATION · 4TH YEAR", ed_uni:"Istanbul Okan University", ed_dept:"Information Systems and Technologies",
   ed_yr:"YR", ed_gpa:"GPA", ed_cert:"CERTIFICATES", ed_lang:"ENGLISH",
   end_kicker:"Next stop", end_h:"Let's work together.",
-  end_btn:"Send email", bk_brand:"BERKAY CARD", bk_st:"Available for internships", bk_open:"OPEN TO", bk_back:"BACK", bk_edu:"SCHOOL", bk_eduv:"Istanbul Okan University · 4th year", bk_a1:"Volunteer internship", bk_a1t:"now",
+  end_btn:"Send email", bk_brand:"BERKAY CARD", bk_st:"Open to internship offers", bk_title:"TITLE", bk_qr:"My LinkedIn", bk_open:"OPEN TO", bk_back:"BACK", bk_edu:"SCHOOL", bk_eduv:"Istanbul Okan University · 4th year", bk_a1:"Volunteer internship · Co-op program", bk_a1t:"now",
   bk_a2:"Full-time · after graduation", bk_tech:"WORKS WITH", bk_lang:"LANGUAGES", bk_langv:"Turkish · English (A2)", bk_loc:"LOCATION",
-  bk_sign:"Write to me, let's talk.", bk_hint:"Flip the card",
-  end_text:"I'm looking for a volunteer internship, and I'm open to full-time work after graduation. Write to me and let's talk."
+  bk_sign:"You can reach me here.", bk_hint:"Flip the card",
+  end_text:"I'm looking for a volunteer internship, and I'm open to full-time work after graduation. Please feel free to get in touch; I'll be glad to reply."
 };
 
 const TR = {};
