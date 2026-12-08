@@ -23,9 +23,7 @@ const EN = {
   p4_a:"My own RAPTOR-based routing engine runs over official timetable data. Options appear as colored strips proportional to their duration, and a live İETT bus-position layer works locally.",
   p4_b:"Backend with FastAPI, SQLAlchemy and PostgreSQL, plus the ETL pipeline that processes GTFS data. The interface uses Next.js, React and Google Maps, with TR/EN and light/dark themes. It has 497 backend tests and GitHub Actions CI.",
   h_exp:"Experience",
-  h_skills:"Technical skills", s_lang:"Languages", s_db:"Databases",
-  h_edu:"Education", edu_school:"Istanbul Okan University", edu_dept:"Information Systems and Technologies, 4th year", edu_meta:"2023 – 2027, GPA 3.24",
-  h_cert:"Certificates", h_lang:"Language", lang_en:"English",
+  h_skills:"Technical skills",
   end_kicker:"Next stop", end_h:"Let's work together.",
   end_text:"I'm looking for a volunteer internship, and I'm open to full-time work after graduation. Write to me and let's talk."
 };
