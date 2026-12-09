@@ -482,3 +482,9 @@ dialog.lb::backdrop{background:rgba(5,10,20,.82)}
 .lb img{display:block;max-width:100%;max-height:88vh;border-radius:12px}
 .lb-x{position:absolute;top:-14px;right:-14px;width:36px;height:36px;border-radius:50%;border:0;background:#fff;color:#0F1E33;font-size:1.4rem;line-height:1;cursor:pointer}
 @media (max-width:640px){.pd-head{grid-template-columns:1fr}.pd-next{grid-template-columns:1fr}.pd-next a:last-child{text-align:left;border-right:0;border-left:8px solid var(--c)}}
+
+/* CV download */
+.btn.dl{display:inline-flex;align-items:center;gap:9px}
+.btn.dl svg,.cvbtn svg{width:20px;height:20px;flex:none}
+.cvbtn{display:inline-flex;align-items:center;gap:9px;height:52px;padding:0 22px;border-radius:999px;border:2px solid var(--rule);background:var(--card);color:var(--ink);text-decoration:none;font-weight:700;transition:transform .2s,border-color .2s,color .2s}
+.cvbtn:hover{transform:translateY(-2px);border-color:var(--blue);color:var(--blue)}
