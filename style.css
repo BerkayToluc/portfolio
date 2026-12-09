@@ -318,7 +318,8 @@ h3{font-weight:700;line-height:1.2}
 .sec,.end{position:relative}
 .bgc{position:absolute;top:clamp(48px,6vw,80px);left:58%;z-index:-1;margin:0;pointer-events:none;
   font:500 13px/1.75 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);opacity:.32;white-space:pre;min-height:9em;text-align:left}
-.end .bgc{top:auto;bottom:clamp(8px,2vw,28px);left:var(--pad)}
+.end-acts{position:relative}
+.end-acts .bgc{top:calc(100% + 26px);left:0;min-height:0}
 .bgc::after{content:"";display:inline-block;width:.55em;height:1.1em;background:var(--ink);vertical-align:text-bottom;margin-left:2px;animation:blink 1s steps(2) infinite}
 main{position:relative;overflow-x:clip}
 @media (max-width:1100px){.bgc{display:none}}
