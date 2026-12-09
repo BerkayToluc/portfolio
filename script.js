@@ -1,9 +1,9 @@
 const EN = {
   skip:"Skip to content", nav_projects:"Projects", nav_exp:"Experience", nav_skills:"Skills", nav_contact:"Contact",
   role:"Full-Stack Developer · Istanbul",
-  lede:"Fourth-year student of Information Systems and Technologies at Istanbul Okan University, and a Full-Stack Developer. I build end-to-end web applications with C# (ASP.NET Core), Python, Node.js and React/Next.js. I write REST APIs with ASP.NET Core, FastAPI and NestJS (Node.js), and design databases on MS SQL Server and PostgreSQL.<span class=\"lede-2\">I have worked with real clients. I took part in teamwork in a two-person team, working with pull requests and code review. I use AI-assisted development tools effectively.</span>",
-  cta_work:"See the projects", cta_mail:"Send an email",
-  status:"Open to internships and part-time roles", photo_alt:"Portrait of Berkay TOLUÇ", route_aria:"Education and career path",
+  lede:"I build end-to-end web applications, from idea to production: APIs with ASP.NET Core, FastAPI and NestJS, interfaces with React/Next.js, and the data layer on MS SQL Server and PostgreSQL.<span class=\"lede-2\">I have shipped projects to production, including one for a real client, and I work in a two-person team with pull requests, code review and CI/CD. I'm a fourth-year Information Systems and Technologies student at Istanbul Okan University.</span>",
+  cta_work:"See the projects", cta_mail:"Send an email", cta_cv:"Download CV",
+  status:"Open to volunteer internships and co-op roles", photo_alt:"Portrait of Berkay TOLUÇ", route_aria:"Education and career path",
   r1:"Okan University", r1s:"Information Systems and Technologies",
   r4:"Projects and internship", r4s:"Internship at Asis Elektronik ve Bilişim Sistemleri<br>5 projects since February 2026",
   r5:"Graduation", r5s:"Next stop: your team",
@@ -28,10 +28,10 @@ const EN = {
   ed_lbl:"EDUCATION · 4TH YEAR", ed_uni:"Istanbul Okan University", ed_dept:"Information Systems and Technologies",
   ed_yr:"YR", ed_gpa:"GPA", ed_cert:"CERTIFICATES", ed_lang:"ENGLISH",
   end_kicker:"Next stop", end_h:"Let's work together.",
-  end_btn:"Send email", bk_brand:"BERKAY CARD", bk_st:"Open to internship offers", bk_title:"TITLE", bk_qr:"My LinkedIn", bk_open:"OPEN TO", bk_back:"BACK", bk_edu:"SCHOOL", bk_eduv:"Istanbul Okan University · 4th year", bk_a1:"Volunteer internship · Co-op program", bk_a1t:"now",
+  end_btn:"Send email", bk_brand:"BERKAY CARD", bk_st:"Open to volunteer internships and co-op roles", bk_title:"TITLE", bk_qr:"My LinkedIn", bk_open:"OPEN TO", bk_back:"BACK", bk_edu:"SCHOOL", bk_eduv:"Istanbul Okan University · 4th year", bk_a1:"Volunteer internship · Co-op program", bk_a1t:"now",
   bk_a2:"Full-time · after graduation", bk_tech:"WORKS WITH", bk_lang:"LANGUAGES", bk_langv:"Turkish · English (A2)", bk_loc:"LOCATION",
   bk_sign:"You can reach me here.", bk_hint:"Flip the card",
-  end_text:"I'm looking for a volunteer internship, and I'm open to full-time work after graduation. Please feel free to get in touch; I'll be glad to reply."
+  end_text:"Open to volunteer internships and co-op roles; I'm also ready for full-time work after graduation. If you have an opportunity or a question, just write to me."
 };
 
 const TR = {};
